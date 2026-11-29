@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-11-27T04:58:44.313Z",
+  "updated_at_utc": "2026-11-29T04:00:08.791Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a",
@@ -415,6 +415,15 @@
       "canonical_path": "fundamentals/ZETA.json",
       "quarters_count": 8,
       "updated_at_utc": "2026-11-27T04:58:44.313Z"
+    },
+    "IRWD": {
+      "latest_hash": "486d204f126be312f7bbf39768e3c4fce45a78d43d5850a5f2ca020f96a15375",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "path": "fundamentals/versions/IRWD/486d204f126be312f7bbf39768e3c4fce45a78d43d5850a5f2ca020f96a15375.json",
+      "canonical_path": "fundamentals/IRWD.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-11-29T04:00:08.791Z"
     }
   }
 }
