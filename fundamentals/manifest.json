@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-11-29T04:00:08.791Z",
+  "updated_at_utc": "2026-11-30T04:00:27.549Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a",
@@ -424,6 +424,15 @@
       "canonical_path": "fundamentals/IRWD.json",
       "quarters_count": 8,
       "updated_at_utc": "2026-11-29T04:00:08.791Z"
+    },
+    "YUMC": {
+      "latest_hash": "2f3501fcc4ffb233ca6399307fff7861d2e778b1d6d3e605f4847b0275f50fa4",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "path": "fundamentals/versions/YUMC/2f3501fcc4ffb233ca6399307fff7861d2e778b1d6d3e605f4847b0275f50fa4.json",
+      "canonical_path": "fundamentals/YUMC.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-11-30T04:00:27.549Z"
     }
   }
 }
