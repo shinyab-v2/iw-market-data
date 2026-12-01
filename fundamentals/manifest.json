@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-11-30T04:00:27.549Z",
+  "updated_at_utc": "2026-12-01T23:53:35.878Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a",
@@ -12,13 +12,13 @@
       "updated_at_utc": "2026-11-27T04:58:27.392Z"
     },
     "MRVL": {
-      "latest_hash": "c71d69ccf211755e3f3d6de764a271d6a2b190b3a6d72df483f57443bcd5445a",
-      "latest_period": "2026-08-01",
-      "filing_date": "2026-08-28",
-      "path": "fundamentals/versions/MRVL/c71d69ccf211755e3f3d6de764a271d6a2b190b3a6d72df483f57443bcd5445a.json",
+      "latest_hash": "13c826d592cd4dff04d5bdb6bec3a1c05b674bc11de3d15c494b5910377ef334",
+      "latest_period": "2026-10-31",
+      "filing_date": "2026-12-01",
+      "path": "fundamentals/versions/MRVL/13c826d592cd4dff04d5bdb6bec3a1c05b674bc11de3d15c494b5910377ef334.json",
       "canonical_path": "fundamentals/MRVL.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:06.913Z"
+      "updated_at_utc": "2026-12-01T23:53:35.878Z"
     },
     "META": {
       "latest_hash": "f29379af545f95c0d441cadfdef37678d338c59a10160735fc78c0fd33bdd501",
