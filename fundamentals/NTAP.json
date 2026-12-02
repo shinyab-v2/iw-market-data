@@ -5,9 +5,66 @@
   "company_name": "NetApp, Inc.",
   "currency": "USD",
   "accounting_standard": "US-GAAP",
-  "updated_at_utc": "2026-11-27T04:58:31.786Z",
-  "latest_period": "2026-07-31",
+  "updated_at_utc": "2026-12-02T10:23:35.664Z",
+  "latest_period": "2026-10-30",
   "quarters": [
+    {
+      "period_end": "2026-10-30",
+      "period_start": "2026-08-01",
+      "ytd_period_start": "2026-04-25",
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "form": "10-Q",
+      "filed_date": "2026-12-01",
+      "accession": "0001193125-26-483827",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/0001193125-26-483827-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 2096000000,
+        "gross_profit": 1517000000,
+        "operating_income": 577000000,
+        "net_income": 453000000,
+        "gaap_basic_eps": 2.31,
+        "gaap_diluted_eps": 2.27,
+        "diluted_shares": 200000000
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 1855000000,
+        "short_term_investments": 1541000000,
+        "total_cash_and_st_investments": 3396000000,
+        "current_debt": 550000000,
+        "long_term_debt": 1938000000,
+        "total_debt": 2488000000,
+        "total_assets": 11226000000,
+        "total_liabilities": 9572000000,
+        "stockholders_equity": 1654000000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 11226000000,
+        "shares_outstanding": 196000000
+      },
+      "cash_flow": {
+        "operating_cash_flow": 454000000,
+        "capex": 107000000,
+        "free_cash_flow": 347000000
+      },
+      "derived": {
+        "revenue_yoy_pct": 36.64,
+        "revenue_qoq_pct": 15.23,
+        "eps_yoy_pct": 50.33,
+        "gross_margin_pct": 72.38,
+        "operating_margin_pct": 27.53,
+        "net_margin_pct": 21.61,
+        "fcf_margin_pct": 16.56,
+        "debt_to_equity": 1.504,
+        "debt_to_cash": 0.733
+      }
+    },
     {
       "period_end": "2026-07-31",
       "period_start": "2026-04-25",
@@ -169,7 +226,7 @@
       },
       "derived": {
         "revenue_yoy_pct": 4.39,
-        "revenue_qoq_pct": 0.47,
+        "revenue_qoq_pct": 11.67,
         "eps_yoy_pct": 15.97,
         "gross_margin_pct": 70.58,
         "operating_margin_pct": 25.34,
@@ -196,7 +253,7 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312525297237/0001193125-25-297237-index.htm",
       "is_amendment": false,
       "income_statement": {
-        "revenue": 1705000000,
+        "revenue": 1534000000,
         "gross_profit": 1227000000,
         "operating_income": 399000000,
         "net_income": 305000000,
@@ -225,13 +282,13 @@
         "free_cash_flow": 78000000
       },
       "derived": {
-        "revenue_yoy_pct": 2.83,
-        "revenue_qoq_pct": 21.96,
-        "eps_yoy_pct": 6.34,
-        "gross_margin_pct": 71.96,
-        "operating_margin_pct": 23.4,
-        "net_margin_pct": 17.89,
-        "fcf_margin_pct": 4.57,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": 9.73,
+        "eps_yoy_pct": null,
+        "gross_margin_pct": 79.99,
+        "operating_margin_pct": 26.01,
+        "net_margin_pct": 19.88,
+        "fcf_margin_pct": 5.08,
         "debt_to_equity": 2.521,
         "debt_to_cash": 0.825
       }
@@ -397,7 +454,7 @@
       },
       "derived": {
         "revenue_yoy_pct": null,
-        "revenue_qoq_pct": -1.03,
+        "revenue_qoq_pct": null,
         "eps_yoy_pct": null,
         "gross_margin_pct": 69.77,
         "operating_margin_pct": 22.06,
@@ -406,71 +463,14 @@
         "debt_to_equity": 2.004,
         "debt_to_cash": 0.882
       }
-    },
-    {
-      "period_end": "2024-10-25",
-      "period_start": "2024-07-27",
-      "ytd_period_start": "2024-04-27",
-      "flow_basis": {
-        "revenue": "DIRECT_QUARTER",
-        "net_income": "DIRECT_QUARTER",
-        "eps": "DIRECT_QUARTER"
-      },
-      "fiscal_year": 2025,
-      "fiscal_period": "Q2",
-      "form": "10-Q",
-      "filed_date": "2024-11-25",
-      "accession": "0000950170-24-130551",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017024130551/0000950170-24-130551-index.htm",
-      "is_amendment": false,
-      "income_statement": {
-        "revenue": 1658000000,
-        "gross_profit": 1177000000,
-        "operating_income": 345000000,
-        "net_income": 299000000,
-        "gaap_basic_eps": 1.47,
-        "gaap_diluted_eps": 1.42,
-        "diluted_shares": 210000000
-      },
-      "balance_sheet": {
-        "cash_and_equivalents": 1478000000,
-        "short_term_investments": 744000000,
-        "total_cash_and_st_investments": 2222000000,
-        "current_debt": 749000000,
-        "long_term_debt": 1244000000,
-        "total_debt": 1993000000,
-        "total_assets": 9004000000,
-        "total_liabilities": 8112000000,
-        "stockholders_equity": 892000000,
-        "minority_interest": null,
-        "temporary_equity": null,
-        "liabilities_and_equity": 9004000000,
-        "shares_outstanding": 203000000
-      },
-      "cash_flow": {
-        "operating_cash_flow": null,
-        "capex": null,
-        "free_cash_flow": null
-      },
-      "derived": {
-        "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "eps_yoy_pct": null,
-        "gross_margin_pct": 70.99,
-        "operating_margin_pct": 20.81,
-        "net_margin_pct": 18.03,
-        "fcf_margin_pct": null,
-        "debt_to_equity": 2.234,
-        "debt_to_cash": 0.897
-      }
     }
   ],
   "ttm": {
-    "as_of_period": "2026-07-31",
+    "as_of_period": "2026-10-30",
     "revenue_ttm": null,
-    "net_income_ttm": 1418000000,
-    "operating_cash_flow_ttm": 1897000000,
-    "free_cash_flow_ttm": 1650000000,
+    "net_income_ttm": 1566000000,
+    "operating_cash_flow_ttm": 2224000000,
+    "free_cash_flow_ttm": 1919000000,
     "diluted_eps_ttm": null,
     "diluted_eps_ttm_status": "MISSING_DIRECT_QUARTER_EPS:2026-04-24"
   },
@@ -486,8 +486,12 @@
       "NON_ETF_VERIFIED",
       "SCHEMA_INTEGRITY_VERIFIED"
     ],
-    "verified_at_utc": "2026-11-27T04:58:31.787Z",
+    "verified_at_utc": "2026-12-02T10:23:35.664Z",
     "balance_sheet_levels": {
+      "2026-10-30": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
       "2026-07-31": {
         "direct_total": "VERIFIED",
         "components": "COMPONENT_VERIFIED"
@@ -515,13 +519,9 @@
       "2025-01-24": {
         "direct_total": "VERIFIED",
         "components": "COMPONENT_VERIFIED"
-      },
-      "2024-10-25": {
-        "direct_total": "VERIFIED",
-        "components": "COMPONENT_VERIFIED"
       }
     },
     "warnings": []
   },
-  "content_hash": "907e3b1abe5fc89523d1ce7c69520ec2f8fabb18f42020c6be7467dfadc8876d"
+  "content_hash": "333039113263f6ed2ee9edb37a8de39d217ef2d3b2fb76fe445c82865e03c6ea"
 }

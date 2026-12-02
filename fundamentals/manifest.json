@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-01T23:53:35.878Z",
+  "updated_at_utc": "2026-12-02T10:23:35.695Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a",
@@ -345,13 +345,13 @@
       "updated_at_utc": "2026-11-27T04:58:30.800Z"
     },
     "NTAP": {
-      "latest_hash": "907e3b1abe5fc89523d1ce7c69520ec2f8fabb18f42020c6be7467dfadc8876d",
-      "latest_period": "2026-07-31",
-      "filing_date": "2026-09-02",
-      "path": "fundamentals/versions/NTAP/907e3b1abe5fc89523d1ce7c69520ec2f8fabb18f42020c6be7467dfadc8876d.json",
+      "latest_hash": "333039113263f6ed2ee9edb37a8de39d217ef2d3b2fb76fe445c82865e03c6ea",
+      "latest_period": "2026-10-30",
+      "filing_date": "2026-12-01",
+      "path": "fundamentals/versions/NTAP/333039113263f6ed2ee9edb37a8de39d217ef2d3b2fb76fe445c82865e03c6ea.json",
       "canonical_path": "fundamentals/NTAP.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:32.075Z"
+      "updated_at_utc": "2026-12-02T10:23:35.695Z"
     },
     "PAYC": {
       "latest_hash": "1ebd8a509428a716b64a74e833cc5c56bddb60fc6221d86f756c69831a1bb184",
