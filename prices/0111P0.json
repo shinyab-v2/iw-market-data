@@ -1,9 +1,9 @@
 {
   "ticker": "0111P0",
-  "updatedAt": "2026-12-01T10:26:25.261Z",
+  "updatedAt": "2026-12-02T17:16:12.483Z",
   "currency": "KRW",
   "market": "KRX",
-  "rows_hash": "ccac2a2d54b4ddb401b4fe1b416d80eb668645be8c34aa921b656101e6578c54",
+  "rows_hash": "01dc5fcb2edaade300971b96ed607dad3a36aedf3a150fb6ee9f70cbd4e345df",
   "rows": [
     {
       "d": "2025-09-30",
@@ -2276,6 +2276,14 @@
       "l": 9875,
       "c": 9885,
       "v": 93189
+    },
+    {
+      "d": "2026-12-02",
+      "o": 9975,
+      "h": 9990,
+      "l": 9910,
+      "c": 9930,
+      "v": 97553
     }
   ]
 }
