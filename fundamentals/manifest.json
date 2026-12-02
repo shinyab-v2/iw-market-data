@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-02T10:23:35.695Z",
+  "updated_at_utc": "2026-12-02T23:58:02.887Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a",
@@ -192,13 +192,13 @@
       "updated_at_utc": "2026-11-27T04:57:56.961Z"
     },
     "CRDO": {
-      "latest_hash": "094a21dc21531dae71d00349aa12b047f21eda5b8d2a80ed6d683019078febb2",
-      "latest_period": "2026-08-01",
-      "filing_date": "2026-09-02",
-      "path": "fundamentals/versions/CRDO/094a21dc21531dae71d00349aa12b047f21eda5b8d2a80ed6d683019078febb2.json",
+      "latest_hash": "c78d3343c94649f3ac4480c214c4951d8e8b879f38d4327dff1e94793172bbd6",
+      "latest_period": "2026-10-31",
+      "filing_date": "2026-12-02",
+      "path": "fundamentals/versions/CRDO/c78d3343c94649f3ac4480c214c4951d8e8b879f38d4327dff1e94793172bbd6.json",
       "canonical_path": "fundamentals/CRDO.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:57:59.912Z"
+      "updated_at_utc": "2026-12-02T23:58:02.887Z"
     },
     "HURN": {
       "latest_hash": "8f60e83aaf40d427f8bfe21bbc3d78658004169db62bb11414d4f9c6600853be",

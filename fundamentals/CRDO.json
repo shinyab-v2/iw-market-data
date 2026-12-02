@@ -5,9 +5,66 @@
   "company_name": "Credo Technology Group Holding Ltd",
   "currency": "USD",
   "accounting_standard": "US-GAAP",
-  "updated_at_utc": "2026-11-27T04:57:59.537Z",
-  "latest_period": "2026-08-01",
+  "updated_at_utc": "2026-12-02T23:58:02.845Z",
+  "latest_period": "2026-10-31",
   "quarters": [
+    {
+      "period_end": "2026-10-31",
+      "period_start": "2026-08-02",
+      "ytd_period_start": "2026-05-03",
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2027,
+      "fiscal_period": "Q2",
+      "form": "10-Q",
+      "filed_date": "2026-12-02",
+      "accession": "0001628280-26-076748",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/0001628280-26-076748-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 540189000,
+        "gross_profit": 345018000,
+        "operating_income": 144082000,
+        "net_income": 156977000,
+        "gaap_basic_eps": 0.83,
+        "gaap_diluted_eps": 0.8,
+        "diluted_shares": 195283000
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 548863000,
+        "short_term_investments": 323713000,
+        "total_cash_and_st_investments": 872576000,
+        "current_debt": null,
+        "long_term_debt": null,
+        "total_debt": null,
+        "total_assets": 3350149000,
+        "total_liabilities": 370304000,
+        "stockholders_equity": 2979845000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 3350149000,
+        "shares_outstanding": 188862000
+      },
+      "cash_flow": {
+        "operating_cash_flow": 152729000,
+        "capex": 30902000,
+        "free_cash_flow": 121827000
+      },
+      "derived": {
+        "revenue_yoy_pct": 101.54,
+        "revenue_qoq_pct": 12.77,
+        "eps_yoy_pct": 81.82,
+        "gross_margin_pct": 63.87,
+        "operating_margin_pct": 26.67,
+        "net_margin_pct": 29.06,
+        "fcf_margin_pct": 22.55,
+        "debt_to_equity": null,
+        "debt_to_cash": null
+      }
+    },
     {
       "period_end": "2026-08-01",
       "period_start": "2026-05-03",
@@ -225,9 +282,9 @@
         "free_cash_flow": 38477000
       },
       "derived": {
-        "revenue_yoy_pct": 272.08,
+        "revenue_yoy_pct": null,
         "revenue_qoq_pct": 20.15,
-        "eps_yoy_pct": 1566.67,
+        "eps_yoy_pct": null,
         "gross_margin_pct": 67.55,
         "operating_margin_pct": 29.4,
         "net_margin_pct": 30.83,
@@ -397,7 +454,7 @@
       },
       "derived": {
         "revenue_yoy_pct": null,
-        "revenue_qoq_pct": 87.41,
+        "revenue_qoq_pct": null,
         "eps_yoy_pct": null,
         "gross_margin_pct": 63.65,
         "operating_margin_pct": 19.4,
@@ -406,71 +463,14 @@
         "debt_to_equity": null,
         "debt_to_cash": null
       }
-    },
-    {
-      "period_end": "2024-11-02",
-      "period_start": "2024-08-04",
-      "ytd_period_start": "2024-04-28",
-      "flow_basis": {
-        "revenue": "DIRECT_QUARTER",
-        "net_income": "DIRECT_QUARTER",
-        "eps": "DIRECT_QUARTER"
-      },
-      "fiscal_year": 2025,
-      "fiscal_period": "Q2",
-      "form": "10-Q",
-      "filed_date": "2024-12-03",
-      "accession": "0001628280-24-049786",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828024049786/0001628280-24-049786-index.htm",
-      "is_amendment": false,
-      "income_statement": {
-        "revenue": 72034000,
-        "gross_profit": 45512000,
-        "operating_income": -8407000,
-        "net_income": -4225000,
-        "gaap_basic_eps": -0.03,
-        "gaap_diluted_eps": -0.03,
-        "diluted_shares": 166487000
-      },
-      "balance_sheet": {
-        "cash_and_equivalents": 239237000,
-        "short_term_investments": 143716000,
-        "total_cash_and_st_investments": 382953000,
-        "current_debt": null,
-        "long_term_debt": null,
-        "total_debt": null,
-        "total_assets": 638551000,
-        "total_liabilities": 70644000,
-        "stockholders_equity": 567907000,
-        "minority_interest": null,
-        "temporary_equity": null,
-        "liabilities_and_equity": 638551000,
-        "shares_outstanding": 167157000
-      },
-      "cash_flow": {
-        "operating_cash_flow": 10285000,
-        "capex": 21948000,
-        "free_cash_flow": -11663000
-      },
-      "derived": {
-        "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "eps_yoy_pct": null,
-        "gross_margin_pct": 63.18,
-        "operating_margin_pct": -11.67,
-        "net_margin_pct": -5.87,
-        "fcf_margin_pct": -16.19,
-        "debt_to_equity": null,
-        "debt_to_cash": null
-      }
     }
   ],
   "ttm": {
-    "as_of_period": "2026-08-01",
-    "revenue_ttm": 1591045000,
-    "net_income_ttm": 538305000,
-    "operating_cash_flow_ttm": 500355000,
-    "free_cash_flow_ttm": 438598000,
+    "as_of_period": "2026-10-31",
+    "revenue_ttm": 1863207000,
+    "net_income_ttm": 612646000,
+    "operating_cash_flow_ttm": 591419000,
+    "free_cash_flow_ttm": 521948000,
     "diluted_eps_ttm": null,
     "diluted_eps_ttm_status": "MISSING_DIRECT_QUARTER_EPS:2026-05-02"
   },
@@ -486,8 +486,12 @@
       "NON_ETF_VERIFIED",
       "SCHEMA_INTEGRITY_VERIFIED"
     ],
-    "verified_at_utc": "2026-11-27T04:57:59.537Z",
+    "verified_at_utc": "2026-12-02T23:58:02.846Z",
     "balance_sheet_levels": {
+      "2026-10-31": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
       "2026-08-01": {
         "direct_total": "VERIFIED",
         "components": "COMPONENT_VERIFIED"
@@ -515,13 +519,9 @@
       "2025-02-01": {
         "direct_total": "VERIFIED",
         "components": "COMPONENT_VERIFIED"
-      },
-      "2024-11-02": {
-        "direct_total": "VERIFIED",
-        "components": "COMPONENT_VERIFIED"
       }
     },
     "warnings": []
   },
-  "content_hash": "094a21dc21531dae71d00349aa12b047f21eda5b8d2a80ed6d683019078febb2"
+  "content_hash": "c78d3343c94649f3ac4480c214c4951d8e8b879f38d4327dff1e94793172bbd6"
 }
