@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "AEHR",
-  "updated_at_utc": "2026-12-03T21:22:14.706Z",
+  "updated_at_utc": "2026-12-04T10:56:52.189Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,9 +25,9 @@
   "bb_lower": 37.32,
   "bb_percent_b": 0.6985,
   "bb_width_pct": 55.18,
-  "volume": 1691668,
-  "volume_ma20": 2581028.4,
-  "volume_ratio": 0.655,
+  "volume": 1703800,
+  "volume_ma20": 2581635,
+  "volume_ratio": 0.66,
   "volume_signal": "LOW",
   "atr14": 6.67,
   "adx14": 22.5,
@@ -55,8 +55,8 @@
   "bbLower": 37.32,
   "bbPercentB": 0.6985,
   "bbWidthPct": 55.18,
-  "volumeMA20": 2581028.4,
-  "volumeRatio": 0.655,
+  "volumeMA20": 2581635,
+  "volumeRatio": 0.66,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -61.21,
   "fromLow52Pct": 187.34,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "f0e463d353f80b9e3883fc7a5004fb00d6e9c285d24d987d446bc150596822d7"
+  "rows_hash": "081ad6492dc8f4b3d617627c50dd2531cfa22b2305111e1d51447fe93ec80b4c"
 }

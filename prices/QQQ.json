@@ -1,9 +1,9 @@
 {
   "ticker": "QQQ",
-  "updatedAt": "2026-12-03T21:22:11.932Z",
+  "updatedAt": "2026-12-04T10:56:49.376Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "5aa0dc1bd134548c81a0f47c79397b9d31c209f904c8dd6d215ca79c5b87e109",
+  "rows_hash": "cae3d992b4fa5c9b775f2614b6da74b0d403c48c6d9a99b7a9d189e8fcd16140",
   "rows": [
     {
       "d": "2024-12-05",
@@ -4003,7 +4003,7 @@
       "h": 675.47,
       "l": 663.42,
       "c": 672.16,
-      "v": 37661737
+      "v": 39451400
     }
   ]
 }

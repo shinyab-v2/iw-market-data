@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "QCOM",
-  "updated_at_utc": "2026-12-03T21:22:13.986Z",
+  "updated_at_utc": "2026-12-04T10:56:51.365Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,9 +25,9 @@
   "bb_lower": 153.68,
   "bb_percent_b": 0.5443,
   "bb_width_pct": 16.81,
-  "volume": 8580414,
-  "volume_ma20": 14793825.7,
-  "volume_ratio": 0.58,
+  "volume": 8621700,
+  "volume_ma20": 14795890,
+  "volume_ratio": 0.583,
   "volume_signal": "LOW",
   "atr14": 9.06,
   "adx14": 11.79,
@@ -55,8 +55,8 @@
   "bbLower": 153.68,
   "bbPercentB": 0.5443,
   "bbWidthPct": 16.81,
-  "volumeMA20": 14793825.7,
-  "volumeRatio": 0.58,
+  "volumeMA20": 14795890,
+  "volumeRatio": 0.583,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -34.97,
   "fromLow52Pct": 38.56,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "69fec6e151d998bbf26f6c6e82a08eae8d0cad737a4b78bd7b6403b96ff32156"
+  "rows_hash": "ca7e667864f5dbc749c747e09d46dbce26c6baef61f44654c158c7f4db72da21"
 }

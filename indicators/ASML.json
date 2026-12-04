@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "ASML",
-  "updated_at_utc": "2026-12-03T21:22:13.608Z",
+  "updated_at_utc": "2026-12-04T10:56:51.013Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,9 +25,9 @@
   "bb_lower": 1230.67,
   "bb_percent_b": 0.4298,
   "bb_width_pct": 23.01,
-  "volume": 1762340,
-  "volume_ma20": 1922822,
-  "volume_ratio": 0.917,
+  "volume": 1776800,
+  "volume_ma20": 1923545,
+  "volume_ratio": 0.924,
   "volume_signal": "NORMAL",
   "atr14": 66.87,
   "adx14": 39.48,
@@ -55,8 +55,8 @@
   "bbLower": 1230.67,
   "bbPercentB": 0.4298,
   "bbWidthPct": 23.01,
-  "volumeMA20": 1922822,
-  "volumeRatio": 0.917,
+  "volumeMA20": 1923545,
+  "volumeRatio": 0.924,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -31.59,
   "fromLow52Pct": 35.47,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "ddc41e3620335badcfce36de6a61e3224653d7a027870e575ed7ac88bcdc71ef"
+  "rows_hash": "369836526af29fe970b701839cfc15c68df5593e72985ddeae066aee79477ac8"
 }

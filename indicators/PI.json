@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "PI",
-  "updated_at_utc": "2026-12-03T21:22:14.585Z",
+  "updated_at_utc": "2026-12-04T10:56:52.079Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,8 +25,8 @@
   "bb_lower": 144.08,
   "bb_percent_b": 1.1048,
   "bb_width_pct": 27.92,
-  "volume": 557507,
-  "volume_ma20": 358120.35,
+  "volume": 557500,
+  "volume_ma20": 358120,
   "volume_ratio": 1.557,
   "volume_signal": "HIGH",
   "atr14": 12.19,
@@ -55,7 +55,7 @@
   "bbLower": 144.08,
   "bbPercentB": 1.1048,
   "bbWidthPct": 27.92,
-  "volumeMA20": 358120.35,
+  "volumeMA20": 358120,
   "volumeRatio": 1.557,
   "volumeSignal": "HIGH",
   "fromHigh52Pct": -9.07,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "af0460f68d677132944d43175381c4cfc5f1e9f1268be4639e709533576c8b3a"
+  "rows_hash": "504821f49ecdf52770bd3df3a8937f7165c8bc8338e7e7440aed0c89192a8a63"
 }

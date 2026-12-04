@@ -1,9 +1,9 @@
 {
   "ticker": "QCOM",
-  "updatedAt": "2026-12-03T21:22:13.977Z",
+  "updatedAt": "2026-12-04T10:56:51.364Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "69fec6e151d998bbf26f6c6e82a08eae8d0cad737a4b78bd7b6403b96ff32156",
+  "rows_hash": "ca7e667864f5dbc749c747e09d46dbce26c6baef61f44654c158c7f4db72da21",
   "rows": [
     {
       "d": "2024-12-05",
@@ -4003,7 +4003,7 @@
       "h": 169.4,
       "l": 164,
       "c": 169.03,
-      "v": 8580414
+      "v": 8621700
     }
   ]
 }

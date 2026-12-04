@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "SMTC",
-  "updated_at_utc": "2026-12-03T21:22:14.479Z",
+  "updated_at_utc": "2026-12-04T10:56:51.955Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,9 +25,9 @@
   "bb_lower": 84.3,
   "bb_percent_b": 0.7001,
   "bb_width_pct": 39.52,
-  "volume": 1940032,
-  "volume_ma20": 3447356.6,
-  "volume_ratio": 0.563,
+  "volume": 1973900,
+  "volume_ma20": 3449050,
+  "volume_ratio": 0.572,
   "volume_signal": "LOW",
   "atr14": 11.53,
   "adx14": 30.38,
@@ -55,8 +55,8 @@
   "bbLower": 84.3,
   "bbPercentB": 0.7001,
   "bbWidthPct": 39.52,
-  "volumeMA20": 3447356.6,
-  "volumeRatio": 0.563,
+  "volumeMA20": 3449050,
+  "volumeRatio": 0.572,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -43.87,
   "fromLow52Pct": 69.84,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "aa63b411eab62f024e5b10a892eb6c9503f20c4f28072e82f1e825f17378749e"
+  "rows_hash": "b3ae02a4068bbc94318c47deb2252747e57f8f9172d3a41656c2e2f878c043ac"
 }

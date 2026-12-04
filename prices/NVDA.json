@@ -1,9 +1,9 @@
 {
   "ticker": "NVDA",
-  "updatedAt": "2026-12-03T21:22:12.216Z",
+  "updatedAt": "2026-12-04T10:56:49.675Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "2a88685dd073dca8af2c094a3bd014df0bf4b8ac8ae02ec1e23e4624b5cd0000",
+  "rows_hash": "7e39936652993fe434f520d63630b69458081909f6c3fde645d34df124eee32b",
   "rows": [
     {
       "d": "2024-12-05",
@@ -4003,7 +4003,7 @@
       "h": 152.33,
       "l": 146.1,
       "c": 150.57,
-      "v": 260536421
+      "v": 264097100
     }
   ]
 }

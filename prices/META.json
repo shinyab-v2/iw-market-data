@@ -1,9 +1,9 @@
 {
   "ticker": "META",
-  "updatedAt": "2026-12-03T21:22:12.775Z",
+  "updatedAt": "2026-12-04T10:56:50.294Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "fccee20a2509be1e3bdd2af143471ae8889f2216be759737f71e291693395c06",
+  "rows_hash": "3912f04908e9cb4339ebe7207f3ef9ff61e15ad4a8a0446f30f56a155a704f96",
   "rows": [
     {
       "d": "2024-12-05",
@@ -4003,7 +4003,7 @@
       "h": 636.97,
       "l": 625,
       "c": 627.51,
-      "v": 9968489
+      "v": 10486500
     }
   ]
 }

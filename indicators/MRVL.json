@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "MRVL",
-  "updated_at_utc": "2026-12-03T21:22:14.100Z",
+  "updated_at_utc": "2026-12-04T10:56:51.498Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,9 +25,9 @@
   "bb_lower": 122.77,
   "bb_percent_b": 0.805,
   "bb_width_pct": 32.73,
-  "volume": 35691316,
-  "volume_ma20": 33180170.8,
-  "volume_ratio": 1.076,
+  "volume": 35934900,
+  "volume_ma20": 33192350,
+  "volume_ratio": 1.083,
   "volume_signal": "NORMAL",
   "atr14": 14.75,
   "adx14": 32.03,
@@ -55,8 +55,8 @@
   "bbLower": 122.77,
   "bbPercentB": 0.805,
   "bbWidthPct": 32.73,
-  "volumeMA20": 33180170.8,
-  "volumeRatio": 1.076,
+  "volumeMA20": 33192350,
+  "volumeRatio": 1.083,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -51.06,
   "fromLow52Pct": 128.39,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "e39b23d4c56d385c37c829122dd14b23b369ac0c845bda69540fa8e6b8c09392"
+  "rows_hash": "d7c5227b1e214b5ca38db6e18b530b9c42c39f416014315a2c5e1310299da38e"
 }

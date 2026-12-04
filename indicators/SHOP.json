@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "SHOP",
-  "updated_at_utc": "2026-12-03T21:22:14.846Z",
+  "updated_at_utc": "2026-12-04T10:56:52.346Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-03",
@@ -25,9 +25,9 @@
   "bb_lower": 126.67,
   "bb_percent_b": 0.4933,
   "bb_width_pct": 20.47,
-  "volume": 5847902,
-  "volume_ma20": 7263295.1,
-  "volume_ratio": 0.805,
+  "volume": 5881800,
+  "volume_ma20": 7264990,
+  "volume_ratio": 0.81,
   "volume_signal": "NORMAL",
   "atr14": 8.18,
   "adx14": 66.32,
@@ -55,8 +55,8 @@
   "bbLower": 126.67,
   "bbPercentB": 0.4933,
   "bbWidthPct": 20.47,
-  "volumeMA20": 7263295.1,
-  "volumeRatio": 0.805,
+  "volumeMA20": 7264990,
+  "volumeRatio": 0.81,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -22.09,
   "fromLow52Pct": 49.91,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "893e4e77a291bac8e3a325a6ea65a8d8d857b1778d98482de9fcaea148a796aa"
+  "rows_hash": "906e2d8a02bb55d2f7037682bd63d249f6c55a11e67a89b75b7f581b70c0ca67"
 }

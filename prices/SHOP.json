@@ -1,9 +1,9 @@
 {
   "ticker": "SHOP",
-  "updatedAt": "2026-12-03T21:22:14.845Z",
+  "updatedAt": "2026-12-04T10:56:52.346Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "893e4e77a291bac8e3a325a6ea65a8d8d857b1778d98482de9fcaea148a796aa",
+  "rows_hash": "906e2d8a02bb55d2f7037682bd63d249f6c55a11e67a89b75b7f581b70c0ca67",
   "rows": [
     {
       "d": "2024-12-05",
@@ -4003,7 +4003,7 @@
       "h": 142.57,
       "l": 137.53,
       "c": 140.92,
-      "v": 5847902
+      "v": 5881800
     }
   ]
 }
