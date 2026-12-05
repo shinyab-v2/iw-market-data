@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "000660",
-  "updated_at_utc": "2026-12-04T10:56:45.149Z",
+  "updated_at_utc": "2026-12-05T03:22:07.236Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-04",
@@ -25,9 +25,9 @@
   "bb_lower": 997735.77,
   "bb_percent_b": 0.753,
   "bb_width_pct": 30.49,
-  "volume": 5693586,
-  "volume_ma20": 3974987.65,
-  "volume_ratio": 1.432,
+  "volume": 5699709,
+  "volume_ma20": 3975293.8,
+  "volume_ratio": 1.434,
   "volume_signal": "NORMAL",
   "atr14": 106671.97,
   "adx14": 26.61,
@@ -55,8 +55,8 @@
   "bbLower": 997735.77,
   "bbPercentB": 0.753,
   "bbWidthPct": 30.49,
-  "volumeMA20": 3974987.65,
-  "volumeRatio": 1.432,
+  "volumeMA20": 3975293.8,
+  "volumeRatio": 1.434,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -57.55,
   "fromLow52Pct": 153.09,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "fe91a1e499d052688404bd196d5756731416c294ca567795085c696a91b83328"
+  "rows_hash": "48bd12479b4e8626664ae7dcf10f06424ee7fd45978b910edf1c7c1d7de37ae9"
 }
