@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-11T01:00:39.758Z",
+  "updated_at_utc": "2026-12-11T04:30:09.493Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450",
@@ -12,13 +12,13 @@
       "updated_at_utc": "2026-12-11T01:00:18.419Z"
     },
     "MRVL": {
-      "latest_hash": "13c826d592cd4dff04d5bdb6bec3a1c05b674bc11de3d15c494b5910377ef334",
+      "latest_hash": "064ae1a82dd2aadb268f7238e20c5f8466813a1409412864e99e65d280ec15e4",
       "latest_period": "2026-10-31",
       "filing_date": "2026-12-01",
-      "path": "fundamentals/versions/MRVL/13c826d592cd4dff04d5bdb6bec3a1c05b674bc11de3d15c494b5910377ef334.json",
+      "path": "fundamentals/versions/MRVL/064ae1a82dd2aadb268f7238e20c5f8466813a1409412864e99e65d280ec15e4.json",
       "canonical_path": "fundamentals/MRVL.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-12-01T23:53:35.878Z"
+      "updated_at_utc": "2026-12-11T04:30:09.493Z"
     },
     "META": {
       "latest_hash": "f29379af545f95c0d441cadfdef37678d338c59a10160735fc78c0fd33bdd501",
@@ -192,13 +192,13 @@
       "updated_at_utc": "2026-12-11T01:00:39.758Z"
     },
     "CRDO": {
-      "latest_hash": "c78d3343c94649f3ac4480c214c4951d8e8b879f38d4327dff1e94793172bbd6",
+      "latest_hash": "938bd0a8bd097b5a77ed25d770ab0c1dbe245dd881f7bb5f5d3161d3f51f4ba8",
       "latest_period": "2026-10-31",
       "filing_date": "2026-12-02",
-      "path": "fundamentals/versions/CRDO/c78d3343c94649f3ac4480c214c4951d8e8b879f38d4327dff1e94793172bbd6.json",
+      "path": "fundamentals/versions/CRDO/938bd0a8bd097b5a77ed25d770ab0c1dbe245dd881f7bb5f5d3161d3f51f4ba8.json",
       "canonical_path": "fundamentals/CRDO.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-12-02T23:58:02.887Z"
+      "updated_at_utc": "2026-12-11T04:30:08.697Z"
     },
     "HURN": {
       "latest_hash": "b3e086995c210fcf4cfe75bf4006e51bcf73e17bdc91001bb4ccbcfdf9a6ea99",
@@ -469,6 +469,33 @@
       "canonical_path": "fundamentals/LIND.json",
       "quarters_count": 8,
       "updated_at_utc": "2026-12-11T01:00:21.226Z"
+    },
+    "ATEN": {
+      "latest_hash": "ea3a795299382a38f21818047813d154e934ff236f137f5dc0ffca911bacd254",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-06",
+      "path": "fundamentals/versions/ATEN/ea3a795299382a38f21818047813d154e934ff236f137f5dc0ffca911bacd254.json",
+      "canonical_path": "fundamentals/ATEN.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-11T04:30:05.792Z"
+    },
+    "BAH": {
+      "latest_hash": "f481e34f10663c5ec1f9a0c4c2b6a3b494c845e511b528924631f91addf8e7ba",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-10-23",
+      "path": "fundamentals/versions/BAH/f481e34f10663c5ec1f9a0c4c2b6a3b494c845e511b528924631f91addf8e7ba.json",
+      "canonical_path": "fundamentals/BAH.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-11T04:30:06.673Z"
+    },
+    "VRDN": {
+      "latest_hash": "c8b629a7c08bcc9a1492cac8b031fe63debb3a198c3f74f560ba4f1f1d6f1a3c",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-04",
+      "path": "fundamentals/versions/VRDN/c8b629a7c08bcc9a1492cac8b031fe63debb3a198c3f74f560ba4f1f1d6f1a3c.json",
+      "canonical_path": "fundamentals/VRDN.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-11T04:30:08.045Z"
     }
   }
 }
