@@ -1,15 +1,15 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-10T04:09:36.464Z",
+  "updated_at_utc": "2026-12-11T01:00:39.758Z",
   "tickers": {
     "FSLY": {
-      "latest_hash": "62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a",
+      "latest_hash": "f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-04",
-      "path": "fundamentals/versions/FSLY/62ffdeeae2afcf00635aabbd37cdb79b684085a900c34d7130099a94c4d5c01a.json",
+      "path": "fundamentals/versions/FSLY/f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450.json",
       "canonical_path": "fundamentals/FSLY.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:27.392Z"
+      "updated_at_utc": "2026-12-11T01:00:18.419Z"
     },
     "MRVL": {
       "latest_hash": "13c826d592cd4dff04d5bdb6bec3a1c05b674bc11de3d15c494b5910377ef334",
@@ -30,22 +30,22 @@
       "updated_at_utc": "2026-11-23T23:30:07.369Z"
     },
     "NFLX": {
-      "latest_hash": "7ac3738ce2f42b4aa219d40e547ac338e905a3eb46ae0603badeb9f02d825f90",
+      "latest_hash": "4e67bf8cd6cdf23e3d42b71f039c2a527f812e2a2f51591e47923bac95be0125",
       "latest_period": "2026-09-30",
       "filing_date": "2026-10-21",
-      "path": "fundamentals/versions/NFLX/7ac3738ce2f42b4aa219d40e547ac338e905a3eb46ae0603badeb9f02d825f90.json",
+      "path": "fundamentals/versions/NFLX/4e67bf8cd6cdf23e3d42b71f039c2a527f812e2a2f51591e47923bac95be0125.json",
       "canonical_path": "fundamentals/NFLX.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:09.421Z"
+      "updated_at_utc": "2026-12-11T01:00:38.254Z"
     },
     "NVDA": {
-      "latest_hash": "b313944e9c5a9e4802c312bf165264bee3898744d2aabedde7e90b2f47ca5a91",
-      "latest_period": "2026-07-26",
-      "filing_date": "2026-08-26",
-      "path": "fundamentals/versions/NVDA/b313944e9c5a9e4802c312bf165264bee3898744d2aabedde7e90b2f47ca5a91.json",
+      "latest_hash": "506ef2326ae13b17ccd70321e0d33eeda073d5893b0263c40de25ceaf1274451",
+      "latest_period": "2026-10-25",
+      "filing_date": "2026-12-09",
+      "path": "fundamentals/versions/NVDA/506ef2326ae13b17ccd70321e0d33eeda073d5893b0263c40de25ceaf1274451.json",
       "canonical_path": "fundamentals/NVDA.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:10.442Z"
+      "updated_at_utc": "2026-12-11T01:00:32.268Z"
     },
     "TSLA": {
       "latest_hash": "3b785dd78afe7361ab51b5067712f77e29d764a098adf57597db748945e64323",
@@ -75,31 +75,31 @@
       "updated_at_utc": "2026-11-23T23:30:07.280Z"
     },
     "BE": {
-      "latest_hash": "2f137c08f429b622a0c4d7d02a906c0fad3c7221c64f27a9ad9cf4ae5b8987ac",
+      "latest_hash": "a9b7e2fee6c0265705b70cffab4cc247ecda2ff14f68943fe74d60a71bf7ed7f",
       "latest_period": "2026-09-30",
       "filing_date": "2026-10-22",
-      "path": "fundamentals/versions/BE/2f137c08f429b622a0c4d7d02a906c0fad3c7221c64f27a9ad9cf4ae5b8987ac.json",
+      "path": "fundamentals/versions/BE/a9b7e2fee6c0265705b70cffab4cc247ecda2ff14f68943fe74d60a71bf7ed7f.json",
       "canonical_path": "fundamentals/BE.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:57:58.425Z"
+      "updated_at_utc": "2026-12-11T01:00:31.575Z"
     },
     "AMD": {
-      "latest_hash": "93feb0bc5141be018702f8c9b1f353b1d92786c55ae28671f951af901770976d",
+      "latest_hash": "1b39bbbc6d7a1e85566a645b8bc651d4637f45a33658747782f64f81c59678ae",
       "latest_period": "2026-09-26",
       "filing_date": "2026-11-04",
-      "path": "fundamentals/versions/AMD/93feb0bc5141be018702f8c9b1f353b1d92786c55ae28671f951af901770976d.json",
+      "path": "fundamentals/versions/AMD/1b39bbbc6d7a1e85566a645b8bc651d4637f45a33658747782f64f81c59678ae.json",
       "canonical_path": "fundamentals/AMD.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:57:54.071Z"
+      "updated_at_utc": "2026-12-11T01:00:38.898Z"
     },
     "LRCX": {
-      "latest_hash": "552fcf31b69268bff6b9b8d1c81858e2dff147676747cb5283d07d378c80b225",
+      "latest_hash": "4759d16691e75be8ccf50871f7d320306fec0a99b30b630673ab436ca460f379",
       "latest_period": "2026-09-27",
       "filing_date": "2026-10-22",
-      "path": "fundamentals/versions/LRCX/552fcf31b69268bff6b9b8d1c81858e2dff147676747cb5283d07d378c80b225.json",
+      "path": "fundamentals/versions/LRCX/4759d16691e75be8ccf50871f7d320306fec0a99b30b630673ab436ca460f379.json",
       "canonical_path": "fundamentals/LRCX.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:05.760Z"
+      "updated_at_utc": "2026-12-11T01:00:34.928Z"
     },
     "AMAT": {
       "latest_hash": "94d4a44f5d1b828d6fc723beddfdc91775124630aebdaef1cc502b3b698bca8a",
@@ -138,13 +138,13 @@
       "updated_at_utc": "2026-11-27T04:58:36.936Z"
     },
     "AEHR": {
-      "latest_hash": "e7dcd406ef3f442c5ad67e17f796cb8da399b1c7bff849958955b68f6b62582d",
+      "latest_hash": "9ac7596f1c6066e847e6ffba7778507b349fc47746e69dfdac121496a79b34f6",
       "latest_period": "2026-09-25",
       "filing_date": "2026-11-06",
-      "path": "fundamentals/versions/AEHR/e7dcd406ef3f442c5ad67e17f796cb8da399b1c7bff849958955b68f6b62582d.json",
+      "path": "fundamentals/versions/AEHR/9ac7596f1c6066e847e6ffba7778507b349fc47746e69dfdac121496a79b34f6.json",
       "canonical_path": "fundamentals/AEHR.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:14.236Z"
+      "updated_at_utc": "2026-12-11T01:00:05.265Z"
     },
     "SHOP": {
       "latest_hash": "f6cdd725f5e952ad0fb5a2dbc1437c50cd7bcb1690b0f2d66a7602f5cd44bbab",
@@ -156,40 +156,40 @@
       "updated_at_utc": "2026-11-27T04:58:40.842Z"
     },
     "PI": {
-      "latest_hash": "0a4b2c117389e4c8d1bbf957996d94a5307cd9051b43a341f9f95e71eb01d405",
+      "latest_hash": "9ef98ee28d2917a268737544c18f3fb2df65d9e1ebbb061ed1a6c8cc9cd74ee7",
       "latest_period": "2026-09-30",
       "filing_date": "2026-10-28",
-      "path": "fundamentals/versions/PI/0a4b2c117389e4c8d1bbf957996d94a5307cd9051b43a341f9f95e71eb01d405.json",
+      "path": "fundamentals/versions/PI/9ef98ee28d2917a268737544c18f3fb2df65d9e1ebbb061ed1a6c8cc9cd74ee7.json",
       "canonical_path": "fundamentals/PI.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:34.681Z"
+      "updated_at_utc": "2026-12-11T01:00:23.695Z"
     },
     "SMTC": {
-      "latest_hash": "811504fbfdd970c2b215aded331a1779eeecdef6bff9521a58de24c5280654e0",
+      "latest_hash": "738d7141dc9c9c21f4082ce480c08b091fc62a6e0a69d2f2404dc7ed4ff65caa",
       "latest_period": "2026-10-25",
       "filing_date": "2026-11-24",
-      "path": "fundamentals/versions/SMTC/811504fbfdd970c2b215aded331a1779eeecdef6bff9521a58de24c5280654e0.json",
+      "path": "fundamentals/versions/SMTC/738d7141dc9c9c21f4082ce480c08b091fc62a6e0a69d2f2404dc7ed4ff65caa.json",
       "canonical_path": "fundamentals/SMTC.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:41.832Z"
+      "updated_at_utc": "2026-12-11T01:00:28.611Z"
     },
     "ANET": {
-      "latest_hash": "5c8f0f78a71efbd7f5650fa37ab0e147f02eb6b4637d942995cbb620282ec13d",
+      "latest_hash": "e9b82d6e17566e28a651057c7164fef9a6bfc95ab0a991dccc39c0c4cc10f306",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-04",
-      "path": "fundamentals/versions/ANET/5c8f0f78a71efbd7f5650fa37ab0e147f02eb6b4637d942995cbb620282ec13d.json",
+      "path": "fundamentals/versions/ANET/e9b82d6e17566e28a651057c7164fef9a6bfc95ab0a991dccc39c0c4cc10f306.json",
       "canonical_path": "fundamentals/ANET.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:57:55.534Z"
+      "updated_at_utc": "2026-12-11T01:00:36.310Z"
     },
     "AXTI": {
-      "latest_hash": "e80fd828ea720320ea38caef079a3012614c585e42acd86810fe699ad1a50daf",
+      "latest_hash": "5b957353222e09c81bb98b6f61c9f54f6bbb5445fc361642db34fa56454ce48a",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-12",
-      "path": "fundamentals/versions/AXTI/e80fd828ea720320ea38caef079a3012614c585e42acd86810fe699ad1a50daf.json",
+      "path": "fundamentals/versions/AXTI/5b957353222e09c81bb98b6f61c9f54f6bbb5445fc361642db34fa56454ce48a.json",
       "canonical_path": "fundamentals/AXTI.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:57:56.961Z"
+      "updated_at_utc": "2026-12-11T01:00:39.758Z"
     },
     "CRDO": {
       "latest_hash": "c78d3343c94649f3ac4480c214c4951d8e8b879f38d4327dff1e94793172bbd6",
@@ -201,49 +201,49 @@
       "updated_at_utc": "2026-12-02T23:58:02.887Z"
     },
     "HURN": {
-      "latest_hash": "8f60e83aaf40d427f8bfe21bbc3d78658004169db62bb11414d4f9c6600853be",
+      "latest_hash": "b3e086995c210fcf4cfe75bf4006e51bcf73e17bdc91001bb4ccbcfdf9a6ea99",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-03",
-      "path": "fundamentals/versions/HURN/8f60e83aaf40d427f8bfe21bbc3d78658004169db62bb11414d4f9c6600853be.json",
+      "path": "fundamentals/versions/HURN/b3e086995c210fcf4cfe75bf4006e51bcf73e17bdc91001bb4ccbcfdf9a6ea99.json",
       "canonical_path": "fundamentals/HURN.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:01.422Z"
+      "updated_at_utc": "2026-12-11T01:00:37.622Z"
     },
     "ISRG": {
-      "latest_hash": "dc5b53ceaabcebaebf9e196e8d91e012712a00dd0734bcbc0cdeb615152f1222",
+      "latest_hash": "73597f3698b0f2891d01309ddcf9740fa68f8994cca718f4786fa1b54c36a81e",
       "latest_period": "2026-09-30",
       "filing_date": "2026-10-21",
-      "path": "fundamentals/versions/ISRG/dc5b53ceaabcebaebf9e196e8d91e012712a00dd0734bcbc0cdeb615152f1222.json",
+      "path": "fundamentals/versions/ISRG/73597f3698b0f2891d01309ddcf9740fa68f8994cca718f4786fa1b54c36a81e.json",
       "canonical_path": "fundamentals/ISRG.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:02.878Z"
+      "updated_at_utc": "2026-12-11T01:00:35.676Z"
     },
     "JOBY": {
-      "latest_hash": "bc0c653e08c95f3827a06a058eb837d54654ccf29c3ff415db713b08d1b35735",
+      "latest_hash": "b446f03c336fa55134235ad9a000f564ade692f4768d2ef7ddb35524ceff597c",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/JOBY/bc0c653e08c95f3827a06a058eb837d54654ccf29c3ff415db713b08d1b35735.json",
+      "path": "fundamentals/versions/JOBY/b446f03c336fa55134235ad9a000f564ade692f4768d2ef7ddb35524ceff597c.json",
       "canonical_path": "fundamentals/JOBY.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:04.217Z"
+      "updated_at_utc": "2026-12-11T01:00:32.975Z"
     },
     "MU": {
-      "latest_hash": "1a45036f400cce5e5dfa99a4f3be1ed74203fbc6a22ded5a4c096d0b2767c8a3",
+      "latest_hash": "15bcb4de48c9c50f81c0b42d3eaaf7a92ea5a2157533252b5c365e4090700a3f",
       "latest_period": "2026-09-03",
       "filing_date": "2026-10-09",
-      "path": "fundamentals/versions/MU/1a45036f400cce5e5dfa99a4f3be1ed74203fbc6a22ded5a4c096d0b2767c8a3.json",
+      "path": "fundamentals/versions/MU/15bcb4de48c9c50f81c0b42d3eaaf7a92ea5a2157533252b5c365e4090700a3f.json",
       "canonical_path": "fundamentals/MU.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:08.099Z"
+      "updated_at_utc": "2026-12-11T01:00:34.277Z"
     },
     "SNDK": {
-      "latest_hash": "d45678e1a7b9c4834b8e692948dde5b5cfc0bb0f1d9889d19ac965a19b80410e",
+      "latest_hash": "a52283a3c97816398dd3fa0ad2afe5f3279bcd3719d6e66edec2f6e5ec3d858f",
       "latest_period": "2026-10-02",
       "filing_date": "2026-10-30",
-      "path": "fundamentals/versions/SNDK/d45678e1a7b9c4834b8e692948dde5b5cfc0bb0f1d9889d19ac965a19b80410e.json",
+      "path": "fundamentals/versions/SNDK/a52283a3c97816398dd3fa0ad2afe5f3279bcd3719d6e66edec2f6e5ec3d858f.json",
       "canonical_path": "fundamentals/SNDK.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:11.501Z"
+      "updated_at_utc": "2026-12-11T01:00:33.573Z"
     },
     "TEM": {
       "latest_hash": "2c3271748a118e5032f7aef3e48fab01feeead31520ef0f5a8694d02669e363d",
@@ -273,58 +273,58 @@
       "updated_at_utc": "2026-11-27T04:58:17.015Z"
     },
     "CVI": {
-      "latest_hash": "5ca4f06805404cec1b145be7f6ec71a6448b31c62f31db8926c50c9731f2e321",
+      "latest_hash": "36666223a476304a85666f546de9c015b4adc3fd7f0a57997cec4100af9f9f3e",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-03",
-      "path": "fundamentals/versions/CVI/5ca4f06805404cec1b145be7f6ec71a6448b31c62f31db8926c50c9731f2e321.json",
+      "path": "fundamentals/versions/CVI/36666223a476304a85666f546de9c015b4adc3fd7f0a57997cec4100af9f9f3e.json",
       "canonical_path": "fundamentals/CVI.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:18.487Z"
+      "updated_at_utc": "2026-12-11T01:00:11.764Z"
     },
     "DINO": {
-      "latest_hash": "864619e5c741b1cefed00c693118e1cf1971a2d19de5927f002a9e99571443b4",
+      "latest_hash": "05bb0848ddb395ee1472fa1089da2fc407372a9dd1a02e11e1a8778adfb58900",
       "latest_period": "2026-09-30",
       "filing_date": "2026-10-28",
-      "path": "fundamentals/versions/DINO/864619e5c741b1cefed00c693118e1cf1971a2d19de5927f002a9e99571443b4.json",
+      "path": "fundamentals/versions/DINO/05bb0848ddb395ee1472fa1089da2fc407372a9dd1a02e11e1a8778adfb58900.json",
       "canonical_path": "fundamentals/DINO.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:19.969Z"
+      "updated_at_utc": "2026-12-11T01:00:13.035Z"
     },
     "DIOD": {
-      "latest_hash": "8436fda5c204379c64b6df1e12455e1e57494799063fb0eedd794996e669c773",
+      "latest_hash": "0ac00edf76885a1fac4b19de74bdc258cfd56e88fafb83e1685a26d3f7f3baec",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/DIOD/8436fda5c204379c64b6df1e12455e1e57494799063fb0eedd794996e669c773.json",
+      "path": "fundamentals/versions/DIOD/0ac00edf76885a1fac4b19de74bdc258cfd56e88fafb83e1685a26d3f7f3baec.json",
       "canonical_path": "fundamentals/DIOD.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:21.713Z"
+      "updated_at_utc": "2026-12-11T01:00:13.946Z"
     },
     "DT": {
-      "latest_hash": "b22b5b740bdb94c62b29ffdb521f96e24460736f77bbab182b0af4b8cf97b30b",
+      "latest_hash": "4963abc265bfdc7210542ae4745f908053030fb165f53c2faa61e4b3e73e16b3",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-03",
-      "path": "fundamentals/versions/DT/b22b5b740bdb94c62b29ffdb521f96e24460736f77bbab182b0af4b8cf97b30b.json",
+      "path": "fundamentals/versions/DT/4963abc265bfdc7210542ae4745f908053030fb165f53c2faa61e4b3e73e16b3.json",
       "canonical_path": "fundamentals/DT.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:23.168Z"
+      "updated_at_utc": "2026-12-11T01:00:14.607Z"
     },
     "DXPE": {
-      "latest_hash": "fdb43ef96828fade6f2f70913b056c2793f1b6bab7847f64a380be5d00c2200a",
+      "latest_hash": "080492fbc95e35ea2c46ed9ab4ff047c0da51858804501c2e7f33a24aee3a9a9",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/DXPE/fdb43ef96828fade6f2f70913b056c2793f1b6bab7847f64a380be5d00c2200a.json",
+      "path": "fundamentals/versions/DXPE/080492fbc95e35ea2c46ed9ab4ff047c0da51858804501c2e7f33a24aee3a9a9.json",
       "canonical_path": "fundamentals/DXPE.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:24.970Z"
+      "updated_at_utc": "2026-12-11T01:00:16.084Z"
     },
     "ELF": {
-      "latest_hash": "b58079e9f1701291373686c66f28aedb75f8fc60954bbde3c8cdd39920e4bc97",
+      "latest_hash": "713dbf9e75d86c8bfa7cf96916b2a01ae851dd98756833a346db2e227a2da3bc",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/ELF/b58079e9f1701291373686c66f28aedb75f8fc60954bbde3c8cdd39920e4bc97.json",
+      "path": "fundamentals/versions/ELF/713dbf9e75d86c8bfa7cf96916b2a01ae851dd98756833a346db2e227a2da3bc.json",
       "canonical_path": "fundamentals/ELF.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:26.265Z"
+      "updated_at_utc": "2026-12-11T01:00:16.795Z"
     },
     "HNGE": {
       "latest_hash": "5b9813df29208d3ea13bdae6a6b00e43c3bc6b2b863dbcd0bd07d200b673fdfe",
@@ -336,58 +336,58 @@
       "updated_at_utc": "2026-11-27T04:58:28.991Z"
     },
     "IT": {
-      "latest_hash": "9c237c768aaa08f71daef3f0031d4016adfe78a33eb78902c33d60a7d420d223",
+      "latest_hash": "73cd4e1bc07ff50360855ea205cefdca8ce18c0979727bb59017ad8ae8734125",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-03",
-      "path": "fundamentals/versions/IT/9c237c768aaa08f71daef3f0031d4016adfe78a33eb78902c33d60a7d420d223.json",
+      "path": "fundamentals/versions/IT/73cd4e1bc07ff50360855ea205cefdca8ce18c0979727bb59017ad8ae8734125.json",
       "canonical_path": "fundamentals/IT.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:30.800Z"
+      "updated_at_utc": "2026-12-11T01:00:20.201Z"
     },
     "NTAP": {
-      "latest_hash": "333039113263f6ed2ee9edb37a8de39d217ef2d3b2fb76fe445c82865e03c6ea",
+      "latest_hash": "422b48ff03d4e29e56ec91ce189a4e137dda2a17e2c21bc9efec9cf831263ee8",
       "latest_period": "2026-10-30",
       "filing_date": "2026-12-01",
-      "path": "fundamentals/versions/NTAP/333039113263f6ed2ee9edb37a8de39d217ef2d3b2fb76fe445c82865e03c6ea.json",
+      "path": "fundamentals/versions/NTAP/422b48ff03d4e29e56ec91ce189a4e137dda2a17e2c21bc9efec9cf831263ee8.json",
       "canonical_path": "fundamentals/NTAP.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-12-02T10:23:35.695Z"
+      "updated_at_utc": "2026-12-11T01:00:21.943Z"
     },
     "PAYC": {
-      "latest_hash": "1ebd8a509428a716b64a74e833cc5c56bddb60fc6221d86f756c69831a1bb184",
+      "latest_hash": "be14da7849a28c64f2f8c394cbb0f5aa4e784fdcaa6df66bb6c9270d94119e6e",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/PAYC/1ebd8a509428a716b64a74e833cc5c56bddb60fc6221d86f756c69831a1bb184.json",
+      "path": "fundamentals/versions/PAYC/be14da7849a28c64f2f8c394cbb0f5aa4e784fdcaa6df66bb6c9270d94119e6e.json",
       "canonical_path": "fundamentals/PAYC.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:33.243Z"
+      "updated_at_utc": "2026-12-11T01:00:22.722Z"
     },
     "PKOH": {
-      "latest_hash": "f1975f3ffcbfc9a7eeb7cf8eee4d80b1b80cf6be5d1b8067881ec2f742cc6aaa",
+      "latest_hash": "8dd013426c5b6b5eb0079aed401ac34bcb4c496e9d1ec519023f8b601da32af6",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/PKOH/f1975f3ffcbfc9a7eeb7cf8eee4d80b1b80cf6be5d1b8067881ec2f742cc6aaa.json",
+      "path": "fundamentals/versions/PKOH/8dd013426c5b6b5eb0079aed401ac34bcb4c496e9d1ec519023f8b601da32af6.json",
       "canonical_path": "fundamentals/PKOH.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:35.987Z"
+      "updated_at_utc": "2026-12-11T01:00:24.372Z"
     },
     "QLYS": {
-      "latest_hash": "e3db7b18e974c7a5763ba6b11f5927923160fd02b01d5c68401d3e37ad0b5b35",
+      "latest_hash": "5839a724d2fe76b97bc653818f77ac4afd1015701c6ffc32c97c47ecfd2c3042",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-09",
-      "path": "fundamentals/versions/QLYS/e3db7b18e974c7a5763ba6b11f5927923160fd02b01d5c68401d3e37ad0b5b35.json",
+      "path": "fundamentals/versions/QLYS/5839a724d2fe76b97bc653818f77ac4afd1015701c6ffc32c97c47ecfd2c3042.json",
       "canonical_path": "fundamentals/QLYS.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:37.855Z"
+      "updated_at_utc": "2026-12-11T01:00:25.604Z"
     },
     "ROG": {
-      "latest_hash": "0f318243696d3be30da0408f65864bcef183a2aae6e39832d3db1eab80af4d53",
+      "latest_hash": "8ed4249de4c8fc96d276e1ebbae564f02ae89499870bfc776b6842b7c0a7212c",
       "latest_period": "2026-09-30",
       "filing_date": "2026-10-28",
-      "path": "fundamentals/versions/ROG/0f318243696d3be30da0408f65864bcef183a2aae6e39832d3db1eab80af4d53.json",
+      "path": "fundamentals/versions/ROG/8ed4249de4c8fc96d276e1ebbae564f02ae89499870bfc776b6842b7c0a7212c.json",
       "canonical_path": "fundamentals/ROG.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:38.899Z"
+      "updated_at_utc": "2026-12-11T01:00:26.291Z"
     },
     "SDGR": {
       "latest_hash": "afd7b6c71f888808f2a0735089116ecee1dbee4fc46e4aebcd03147eab9ba0db",
@@ -417,22 +417,22 @@
       "updated_at_utc": "2026-11-27T04:58:44.313Z"
     },
     "IRWD": {
-      "latest_hash": "486d204f126be312f7bbf39768e3c4fce45a78d43d5850a5f2ca020f96a15375",
+      "latest_hash": "1cfb190afb830ee4b5ec27c47be44702d0ef5baf7c629bf7f48e0368452f35b1",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/IRWD/486d204f126be312f7bbf39768e3c4fce45a78d43d5850a5f2ca020f96a15375.json",
+      "path": "fundamentals/versions/IRWD/1cfb190afb830ee4b5ec27c47be44702d0ef5baf7c629bf7f48e0368452f35b1.json",
       "canonical_path": "fundamentals/IRWD.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-29T04:00:08.791Z"
+      "updated_at_utc": "2026-12-11T01:00:19.477Z"
     },
     "YUMC": {
-      "latest_hash": "2f3501fcc4ffb233ca6399307fff7861d2e778b1d6d3e605f4847b0275f50fa4",
+      "latest_hash": "1ca82734fd5b0bf50968bac8b441c583a922e63690c08dd31aa45ab96d7bc6a7",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-05",
-      "path": "fundamentals/versions/YUMC/2f3501fcc4ffb233ca6399307fff7861d2e778b1d6d3e605f4847b0275f50fa4.json",
+      "path": "fundamentals/versions/YUMC/1ca82734fd5b0bf50968bac8b441c583a922e63690c08dd31aa45ab96d7bc6a7.json",
       "canonical_path": "fundamentals/YUMC.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-30T04:00:27.549Z"
+      "updated_at_utc": "2026-12-11T01:00:29.706Z"
     },
     "RBLX": {
       "latest_hash": "75fdbb0bf72e0a722ad6b0653eee25d1d14f2b7f5599edeab7a5b48c620030b4",
@@ -442,6 +442,33 @@
       "canonical_path": "fundamentals/RBLX.json",
       "quarters_count": 8,
       "updated_at_utc": "2026-12-10T04:09:36.464Z"
+    },
+    "AXGN": {
+      "latest_hash": "d9803a09b971dae3e3cf2334f7283758f402f006e82e66fb11ef067fd45b156a",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-10-28",
+      "path": "fundamentals/versions/AXGN/d9803a09b971dae3e3cf2334f7283758f402f006e82e66fb11ef067fd45b156a.json",
+      "canonical_path": "fundamentals/AXGN.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-11T01:00:08.347Z"
+    },
+    "BIIB": {
+      "latest_hash": "4de06178536327d7db87bf32a71ff3c9d2a0089ba85016feca162cc54439a165",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-10-28",
+      "path": "fundamentals/versions/BIIB/4de06178536327d7db87bf32a71ff3c9d2a0089ba85016feca162cc54439a165.json",
+      "canonical_path": "fundamentals/BIIB.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-11T01:00:09.069Z"
+    },
+    "LIND": {
+      "latest_hash": "1ba91b1107c6c44dd119417040b66f1a8c3f7624307d3b0aafb57480efe77ea2",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-03",
+      "path": "fundamentals/versions/LIND/1ba91b1107c6c44dd119417040b66f1a8c3f7624307d3b0aafb57480efe77ea2.json",
+      "canonical_path": "fundamentals/LIND.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-11T01:00:21.226Z"
     }
   }
 }

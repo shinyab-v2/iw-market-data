@@ -5,7 +5,7 @@
   "company_name": "AXT INC",
   "currency": "USD",
   "accounting_standard": "US-GAAP",
-  "updated_at_utc": "2026-11-27T04:57:56.579Z",
+  "updated_at_utc": "2026-12-11T01:00:39.733Z",
   "latest_period": "2026-09-30",
   "quarters": [
     {
@@ -46,7 +46,14 @@
         "minority_interest": 27188000,
         "temporary_equity": 42287000,
         "liabilities_and_equity": 1217880000,
-        "shares_outstanding": 65574000
+        "shares_outstanding": 65574000,
+        "cover_shares_outstanding": {
+          "value": 65722351,
+          "measured_at": "2026-11-04",
+          "filed_at": "2026-11-12",
+          "accession": "0001437749-26-036542",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": 101668000,
@@ -103,7 +110,14 @@
         "minority_interest": 24839000,
         "temporary_equity": 39735000,
         "liabilities_and_equity": 1097192000,
-        "shares_outstanding": 65570000
+        "shares_outstanding": 65570000,
+        "cover_shares_outstanding": {
+          "value": 65573212,
+          "measured_at": "2026-08-03",
+          "filed_at": "2026-08-13",
+          "accession": "0001437749-26-027677",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": 10784000,
@@ -160,7 +174,14 @@
         "minority_interest": 23576000,
         "temporary_equity": 38516000,
         "liabilities_and_equity": 444598000,
-        "shares_outstanding": 55579000
+        "shares_outstanding": 55579000,
+        "cover_shares_outstanding": {
+          "value": 65423184,
+          "measured_at": "2026-05-04",
+          "filed_at": "2026-05-14",
+          "accession": "0001437749-26-017054",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": -11684000,
@@ -217,7 +238,14 @@
         "minority_interest": 23285000,
         "temporary_equity": 38056000,
         "liabilities_and_equity": 433751000,
-        "shares_outstanding": 55337000
+        "shares_outstanding": 55337000,
+        "cover_shares_outstanding": {
+          "value": 55573599,
+          "measured_at": "2026-03-02",
+          "filed_at": "2026-03-17",
+          "accession": "0001437749-26-008612",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": 4290000,
@@ -274,7 +302,14 @@
         "minority_interest": 23197000,
         "temporary_equity": 38111000,
         "liabilities_and_equity": 334034000,
-        "shares_outstanding": 46218000
+        "shares_outstanding": 46218000,
+        "cover_shares_outstanding": {
+          "value": 46623170,
+          "measured_at": "2025-11-01",
+          "filed_at": "2025-11-13",
+          "accession": "0001437749-25-034843",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": -9151000,
@@ -331,7 +366,14 @@
         "minority_interest": 22907000,
         "temporary_equity": 38010000,
         "liabilities_and_equity": 329003000,
-        "shares_outstanding": 46078000
+        "shares_outstanding": 46078000,
+        "cover_shares_outstanding": {
+          "value": 46124935,
+          "measured_at": "2025-08-01",
+          "filed_at": "2025-08-13",
+          "accession": "0001437749-25-026516",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": -4576000,
@@ -388,7 +430,14 @@
         "minority_interest": 23010000,
         "temporary_equity": 38125000,
         "liabilities_and_equity": 333477000,
-        "shares_outstanding": 45604000
+        "shares_outstanding": 45604000,
+        "cover_shares_outstanding": {
+          "value": 45603682,
+          "measured_at": "2025-05-01",
+          "filed_at": "2025-05-14",
+          "accession": "0001558370-25-007751",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": -3346000,
@@ -445,7 +494,14 @@
         "minority_interest": 23561000,
         "temporary_equity": 38577000,
         "liabilities_and_equity": 339314000,
-        "shares_outstanding": 45358000
+        "shares_outstanding": 45358000,
+        "cover_shares_outstanding": {
+          "value": 45597995,
+          "measured_at": "2025-03-01",
+          "filed_at": "2025-03-14",
+          "accession": "0001558370-25-003004",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
       },
       "cash_flow": {
         "operating_cash_flow": 1270000,
@@ -486,7 +542,7 @@
       "NON_ETF_VERIFIED",
       "SCHEMA_INTEGRITY_VERIFIED"
     ],
-    "verified_at_utc": "2026-11-27T04:57:56.579Z",
+    "verified_at_utc": "2026-12-11T01:00:39.733Z",
     "balance_sheet_levels": {
       "2026-09-30": {
         "direct_total": "VERIFIED",
@@ -523,5 +579,5 @@
     },
     "warnings": []
   },
-  "content_hash": "e80fd828ea720320ea38caef079a3012614c585e42acd86810fe699ad1a50daf"
+  "content_hash": "5b957353222e09c81bb98b6f61c9f54f6bbb5445fc361642db34fa56454ce48a"
 }

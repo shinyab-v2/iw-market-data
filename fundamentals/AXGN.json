@@ -1,0 +1,583 @@
+{
+  "schema_version": "fundamental-v1",
+  "ticker": "AXGN",
+  "cik": "805928",
+  "company_name": "Axogen, Inc.",
+  "currency": "USD",
+  "accounting_standard": "US-GAAP",
+  "updated_at_utc": "2026-12-11T01:00:08.329Z",
+  "latest_period": "2026-09-30",
+  "quarters": [
+    {
+      "period_end": "2026-09-30",
+      "period_start": "2026-07-01",
+      "ytd_period_start": "2026-01-01",
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "form": "10-Q",
+      "filed_date": "2026-10-28",
+      "accession": "0000805928-26-000108",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000108/0000805928-26-000108-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 75834000,
+        "gross_profit": 56731000,
+        "operating_income": 955000,
+        "net_income": 2334000,
+        "gaap_basic_eps": 0.04,
+        "gaap_diluted_eps": 0.04,
+        "diluted_shares": 61525789
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 328888000,
+        "short_term_investments": 19180000,
+        "total_cash_and_st_investments": 348068000,
+        "current_debt": null,
+        "long_term_debt": 0,
+        "total_debt": 0,
+        "total_assets": 550339000,
+        "total_liabilities": 54236000,
+        "stockholders_equity": 496103000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 550339000,
+        "shares_outstanding": 59724524,
+        "cover_shares_outstanding": {
+          "value": 59730715,
+          "measured_at": "2026-10-26",
+          "filed_at": "2026-10-28",
+          "accession": "0000805928-26-000108",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 16536000,
+        "capex": 1392000,
+        "free_cash_flow": 15144000
+      },
+      "derived": {
+        "revenue_yoy_pct": 26.22,
+        "revenue_qoq_pct": 8.75,
+        "eps_yoy_pct": 300,
+        "gross_margin_pct": 74.81,
+        "operating_margin_pct": 1.26,
+        "net_margin_pct": 3.08,
+        "fcf_margin_pct": 19.97,
+        "debt_to_equity": 0,
+        "debt_to_cash": 0
+      }
+    },
+    {
+      "period_end": "2026-06-30",
+      "period_start": "2026-04-01",
+      "ytd_period_start": "2026-01-01",
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "form": "10-Q",
+      "filed_date": "2026-07-29",
+      "accession": "0000805928-26-000094",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000094/0000805928-26-000094-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 69731000,
+        "gross_profit": 50674000,
+        "operating_income": -2156000,
+        "net_income": -1516000,
+        "gaap_basic_eps": -0.03,
+        "gaap_diluted_eps": -0.03,
+        "diluted_shares": 53339258
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 94572000,
+        "short_term_investments": 16840000,
+        "total_cash_and_st_investments": 111412000,
+        "current_debt": null,
+        "long_term_debt": 0,
+        "total_debt": 0,
+        "total_assets": 304863000,
+        "total_liabilities": 48606000,
+        "stockholders_equity": 256257000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 304863000,
+        "shares_outstanding": 53656293,
+        "cover_shares_outstanding": {
+          "value": 53761513,
+          "measured_at": "2026-07-27",
+          "filed_at": "2026-07-29",
+          "accession": "0000805928-26-000094",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 7221000,
+        "capex": 893000,
+        "free_cash_flow": 6328000
+      },
+      "derived": {
+        "revenue_yoy_pct": 23.06,
+        "revenue_qoq_pct": 13.46,
+        "eps_yoy_pct": -400,
+        "gross_margin_pct": 72.67,
+        "operating_margin_pct": -3.09,
+        "net_margin_pct": -2.17,
+        "fcf_margin_pct": 9.07,
+        "debt_to_equity": 0,
+        "debt_to_cash": 0
+      }
+    },
+    {
+      "period_end": "2026-03-31",
+      "period_start": "2026-01-01",
+      "ytd_period_start": null,
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "filed_date": "2026-04-28",
+      "accession": "0000805928-26-000053",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000053/0000805928-26-000053-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 61457000,
+        "gross_profit": 46189000,
+        "operating_income": -2832000,
+        "net_income": -19584000,
+        "gaap_basic_eps": -0.38,
+        "gaap_diluted_eps": -0.38,
+        "diluted_shares": 51591504
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 82654000,
+        "short_term_investments": 18947000,
+        "total_cash_and_st_investments": 101601000,
+        "current_debt": null,
+        "long_term_debt": 0,
+        "total_debt": 0,
+        "total_assets": 289488000,
+        "total_liabilities": 44680000,
+        "stockholders_equity": 244808000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 289488000,
+        "shares_outstanding": 53153471,
+        "cover_shares_outstanding": {
+          "value": 53177824,
+          "measured_at": "2026-04-24",
+          "filed_at": "2026-04-28",
+          "accession": "0000805928-26-000053",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 1565000,
+        "capex": 2789000,
+        "free_cash_flow": -1224000
+      },
+      "derived": {
+        "revenue_yoy_pct": 26.56,
+        "revenue_qoq_pct": 2.59,
+        "eps_yoy_pct": -375,
+        "gross_margin_pct": 75.16,
+        "operating_margin_pct": -4.61,
+        "net_margin_pct": -31.87,
+        "fcf_margin_pct": -1.99,
+        "debt_to_equity": 0,
+        "debt_to_cash": 0
+      }
+    },
+    {
+      "period_end": "2025-12-31",
+      "period_start": "2025-10-01",
+      "ytd_period_start": "2025-01-01",
+      "flow_basis": {
+        "revenue": "ANNUAL_MINUS_9M",
+        "net_income": "ANNUAL_MINUS_9M",
+        "eps": null
+      },
+      "fiscal_year": 2025,
+      "fiscal_period": "Q4",
+      "form": "10-K",
+      "filed_date": "2026-02-24",
+      "accession": "0000805928-26-000031",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/0000805928-26-000031-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 59904000,
+        "gross_profit": 44409000,
+        "operating_income": -9772000,
+        "net_income": -13156000,
+        "gaap_basic_eps": null,
+        "gaap_diluted_eps": null,
+        "diluted_shares": null
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 35548000,
+        "short_term_investments": 5980000,
+        "total_cash_and_st_investments": 41528000,
+        "current_debt": null,
+        "long_term_debt": 48387000,
+        "total_debt": 48387000,
+        "total_assets": 221687000,
+        "total_liabilities": 92840000,
+        "stockholders_equity": 128847000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 221687000,
+        "shares_outstanding": 47199797,
+        "cover_shares_outstanding": {
+          "value": 51897682,
+          "measured_at": "2026-02-20",
+          "filed_at": "2026-02-24",
+          "accession": "0000805928-26-000031",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 3038000,
+        "capex": 1247000,
+        "free_cash_flow": 1791000
+      },
+      "derived": {
+        "revenue_yoy_pct": 21.25,
+        "revenue_qoq_pct": -0.3,
+        "eps_yoy_pct": null,
+        "gross_margin_pct": 74.13,
+        "operating_margin_pct": -16.31,
+        "net_margin_pct": -21.96,
+        "fcf_margin_pct": 2.99,
+        "debt_to_equity": 0.376,
+        "debt_to_cash": 1.165
+      }
+    },
+    {
+      "period_end": "2025-09-30",
+      "period_start": "2025-07-01",
+      "ytd_period_start": "2025-01-01",
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2025,
+      "fiscal_period": "Q3",
+      "form": "10-Q",
+      "filed_date": "2025-10-29",
+      "accession": "0000805928-25-000130",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592825000130/0000805928-25-000130-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 60082000,
+        "gross_profit": 45993000,
+        "operating_income": 1912000,
+        "net_income": 708000,
+        "gaap_basic_eps": 0.02,
+        "gaap_diluted_eps": 0.01,
+        "diluted_shares": 49088436
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 23902000,
+        "short_term_investments": 11889000,
+        "total_cash_and_st_investments": 35791000,
+        "current_debt": null,
+        "long_term_debt": 48162000,
+        "total_debt": 48162000,
+        "total_assets": 216400000,
+        "total_liabilities": 95595000,
+        "stockholders_equity": 120805000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 216400000,
+        "shares_outstanding": 46117283,
+        "cover_shares_outstanding": {
+          "value": 46122289,
+          "measured_at": "2025-10-27",
+          "filed_at": "2025-10-29",
+          "accession": "0000805928-25-000130",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 3223000,
+        "capex": 1520000,
+        "free_cash_flow": 1703000
+      },
+      "derived": {
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": 6.04,
+        "eps_yoy_pct": null,
+        "gross_margin_pct": 76.55,
+        "operating_margin_pct": 3.18,
+        "net_margin_pct": 1.18,
+        "fcf_margin_pct": 2.83,
+        "debt_to_equity": 0.399,
+        "debt_to_cash": 1.346
+      }
+    },
+    {
+      "period_end": "2025-06-30",
+      "period_start": "2025-04-01",
+      "ytd_period_start": "2025-01-01",
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2025,
+      "fiscal_period": "Q2",
+      "form": "10-Q",
+      "filed_date": "2025-08-05",
+      "accession": "0000805928-25-000107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592825000107/0000805928-25-000107-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 56662000,
+        "gross_profit": 42018000,
+        "operating_income": 1672000,
+        "net_income": 579000,
+        "gaap_basic_eps": 0.01,
+        "gaap_diluted_eps": 0.01,
+        "diluted_shares": 47980830
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 20036000,
+        "short_term_investments": 9886000,
+        "total_cash_and_st_investments": 29922000,
+        "current_debt": null,
+        "long_term_debt": 47938000,
+        "total_debt": 47938000,
+        "total_assets": 205453000,
+        "total_liabilities": 93177000,
+        "stockholders_equity": 112276000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 205453000,
+        "shares_outstanding": 45765290,
+        "cover_shares_outstanding": {
+          "value": 46012574,
+          "measured_at": "2025-07-31",
+          "filed_at": "2025-08-05",
+          "accession": "0000805928-25-000107",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 7730000,
+        "capex": 722000,
+        "free_cash_flow": 7008000
+      },
+      "derived": {
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": 16.68,
+        "eps_yoy_pct": null,
+        "gross_margin_pct": 74.16,
+        "operating_margin_pct": 2.95,
+        "net_margin_pct": 1.02,
+        "fcf_margin_pct": 12.37,
+        "debt_to_equity": 0.427,
+        "debt_to_cash": 1.602
+      }
+    },
+    {
+      "period_end": "2025-03-31",
+      "period_start": "2025-01-01",
+      "ytd_period_start": null,
+      "flow_basis": {
+        "revenue": "DIRECT_QUARTER",
+        "net_income": "DIRECT_QUARTER",
+        "eps": "DIRECT_QUARTER"
+      },
+      "fiscal_year": 2025,
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "filed_date": "2025-05-08",
+      "accession": "0000805928-25-000064",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592825000064/0000805928-25-000064-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 48560000,
+        "gross_profit": 34933000,
+        "operating_income": -1661000,
+        "net_income": -3834000,
+        "gaap_basic_eps": -0.08,
+        "gaap_diluted_eps": -0.08,
+        "diluted_shares": 45204076
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 18096000,
+        "short_term_investments": 3973000,
+        "total_cash_and_st_investments": 22069000,
+        "current_debt": null,
+        "long_term_debt": 47716000,
+        "total_debt": 47716000,
+        "total_assets": 196165000,
+        "total_liabilities": 90800000,
+        "stockholders_equity": 105365000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 196165000,
+        "shares_outstanding": 45512623,
+        "cover_shares_outstanding": {
+          "value": 45544044,
+          "measured_at": "2025-05-05",
+          "filed_at": "2025-05-08",
+          "accession": "0000805928-25-000064",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": -13179000,
+        "capex": 256000,
+        "free_cash_flow": -13435000
+      },
+      "derived": {
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": -1.71,
+        "eps_yoy_pct": null,
+        "gross_margin_pct": 71.94,
+        "operating_margin_pct": -3.42,
+        "net_margin_pct": -7.9,
+        "fcf_margin_pct": -27.67,
+        "debt_to_equity": 0.453,
+        "debt_to_cash": 2.162
+      }
+    },
+    {
+      "period_end": "2024-12-31",
+      "period_start": "2024-10-01",
+      "ytd_period_start": "2024-01-01",
+      "flow_basis": {
+        "revenue": "ANNUAL_MINUS_9M",
+        "net_income": "ANNUAL_MINUS_9M",
+        "eps": null
+      },
+      "fiscal_year": 2024,
+      "fiscal_period": "Q4",
+      "form": "10-K",
+      "filed_date": "2025-02-26",
+      "accession": "0000805928-25-000017",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/805928/000080592825000017/0000805928-25-000017-index.htm",
+      "is_amendment": false,
+      "income_statement": {
+        "revenue": 49405000,
+        "gross_profit": 37575000,
+        "operating_income": 2017000,
+        "net_income": 450000,
+        "gaap_basic_eps": null,
+        "gaap_diluted_eps": null,
+        "diluted_shares": null
+      },
+      "balance_sheet": {
+        "cash_and_equivalents": 27554000,
+        "short_term_investments": 5928000,
+        "total_cash_and_st_investments": 33482000,
+        "current_debt": null,
+        "long_term_debt": 47496000,
+        "total_debt": 47496000,
+        "total_assets": 203728000,
+        "total_liabilities": 99821000,
+        "stockholders_equity": 103907000,
+        "minority_interest": null,
+        "temporary_equity": null,
+        "liabilities_and_equity": 203728000,
+        "shares_outstanding": 44148836,
+        "cover_shares_outstanding": {
+          "value": 44343785,
+          "measured_at": "2025-02-19",
+          "filed_at": "2025-02-26",
+          "accession": "0000805928-25-000017",
+          "tag": "dei:EntityCommonStockSharesOutstanding"
+        }
+      },
+      "cash_flow": {
+        "operating_cash_flow": 8735000,
+        "capex": 670000,
+        "free_cash_flow": 8065000
+      },
+      "derived": {
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "eps_yoy_pct": null,
+        "gross_margin_pct": 76.06,
+        "operating_margin_pct": 4.08,
+        "net_margin_pct": 0.91,
+        "fcf_margin_pct": 16.32,
+        "debt_to_equity": 0.457,
+        "debt_to_cash": 1.419
+      }
+    }
+  ],
+  "ttm": {
+    "as_of_period": "2026-09-30",
+    "revenue_ttm": 266926000,
+    "net_income_ttm": -31922000,
+    "operating_cash_flow_ttm": 28360000,
+    "free_cash_flow_ttm": 22039000,
+    "diluted_eps_ttm": null,
+    "diluted_eps_ttm_status": "MISSING_DIRECT_QUARTER_EPS:2025-12-31"
+  },
+  "quality": {
+    "tier": "ACCOUNTING_VALIDATED",
+    "validation_checks": [
+      "SEC_EDGAR_FACTS_VERIFIED",
+      "QUARTER_YTD_DURATION_SEPARATED",
+      "BALANCE_SHEET_IDENTITY_VERIFIED",
+      "FCF_IDENTITY_VERIFIED",
+      "ACCOUNTING_IDENTITIES_VERIFIED",
+      "DATE_INTEGRITY_VERIFIED",
+      "NON_ETF_VERIFIED",
+      "SCHEMA_INTEGRITY_VERIFIED"
+    ],
+    "verified_at_utc": "2026-12-11T01:00:08.330Z",
+    "balance_sheet_levels": {
+      "2026-09-30": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2026-06-30": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2026-03-31": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2025-12-31": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2025-09-30": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2025-06-30": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2025-03-31": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      },
+      "2024-12-31": {
+        "direct_total": "VERIFIED",
+        "components": "COMPONENT_VERIFIED"
+      }
+    },
+    "warnings": []
+  },
+  "content_hash": "d9803a09b971dae3e3cf2334f7283758f402f006e82e66fb11ef067fd45b156a"
+}
