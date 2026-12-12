@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-11T04:30:09.493Z",
+  "updated_at_utc": "2026-12-12T01:30:28.333Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450",
@@ -408,13 +408,13 @@
       "updated_at_utc": "2026-11-27T04:58:42.930Z"
     },
     "ZETA": {
-      "latest_hash": "f6c5a59dd13e740825e3379fe424c896e2fe00c76ac36d86fcf5a4e116109db9",
+      "latest_hash": "6503cde97e775839df092fa5ff27bacdaf96d51da3ee4a1d8860eef0b897ec41",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-09",
-      "path": "fundamentals/versions/ZETA/f6c5a59dd13e740825e3379fe424c896e2fe00c76ac36d86fcf5a4e116109db9.json",
+      "path": "fundamentals/versions/ZETA/6503cde97e775839df092fa5ff27bacdaf96d51da3ee4a1d8860eef0b897ec41.json",
       "canonical_path": "fundamentals/ZETA.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-11-27T04:58:44.313Z"
+      "updated_at_utc": "2026-12-12T01:30:28.333Z"
     },
     "IRWD": {
       "latest_hash": "1cfb190afb830ee4b5ec27c47be44702d0ef5baf7c629bf7f48e0368452f35b1",

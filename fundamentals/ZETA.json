@@ -2,10 +2,10 @@
   "schema_version": "fundamental-v1",
   "ticker": "ZETA",
   "cik": "1851003",
-  "company_name": "ZETA GLOBAL HOLDINGS CORP.",
+  "company_name": "Zeta Global Holdings Corp.",
   "currency": "USD",
   "accounting_standard": "US-GAAP",
-  "updated_at_utc": "2026-11-27T04:58:44.025Z",
+  "updated_at_utc": "2026-12-12T01:30:28.308Z",
   "latest_period": "2026-09-30",
   "quarters": [
     {
@@ -486,7 +486,7 @@
       "NON_ETF_VERIFIED",
       "SCHEMA_INTEGRITY_VERIFIED"
     ],
-    "verified_at_utc": "2026-11-27T04:58:44.026Z",
+    "verified_at_utc": "2026-12-12T01:30:28.308Z",
     "balance_sheet_levels": {
       "2026-09-30": {
         "direct_total": "VERIFIED",
@@ -523,5 +523,5 @@
     },
     "warnings": []
   },
-  "content_hash": "f6c5a59dd13e740825e3379fe424c896e2fe00c76ac36d86fcf5a4e116109db9"
+  "content_hash": "6503cde97e775839df092fa5ff27bacdaf96d51da3ee4a1d8860eef0b897ec41"
 }
