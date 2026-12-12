@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-12T01:30:28.333Z",
+  "updated_at_utc": "2026-12-12T04:00:10.090Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450",
@@ -496,6 +496,24 @@
       "canonical_path": "fundamentals/VRDN.json",
       "quarters_count": 8,
       "updated_at_utc": "2026-12-11T04:30:08.045Z"
+    },
+    "AMC": {
+      "latest_hash": "ab28e1c370152c38b6813429951796f9a32d0d211a94f39e97374bcc489f625f",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-04",
+      "path": "fundamentals/versions/AMC/ab28e1c370152c38b6813429951796f9a32d0d211a94f39e97374bcc489f625f.json",
+      "canonical_path": "fundamentals/AMC.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-12T04:00:08.999Z"
+    },
+    "FWONA": {
+      "latest_hash": "6dec4538249fd3fb883046239551d3c1daeb8fba3595c69e211f26c6a3d45bb8",
+      "latest_period": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "path": "fundamentals/versions/FWONA/6dec4538249fd3fb883046239551d3c1daeb8fba3595c69e211f26c6a3d45bb8.json",
+      "canonical_path": "fundamentals/FWONA.json",
+      "quarters_count": 8,
+      "updated_at_utc": "2026-12-12T04:00:10.090Z"
     }
   }
 }
