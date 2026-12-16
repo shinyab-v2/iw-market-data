@@ -2,10 +2,10 @@
   "schema_version": "fundamental-v1",
   "ticker": "CVI",
   "cik": "1376139",
-  "company_name": "CVR ENERGY INC",
+  "company_name": "CVR ENERGY, INC",
   "currency": "USD",
   "accounting_standard": "US-GAAP",
-  "updated_at_utc": "2026-12-11T01:00:11.745Z",
+  "updated_at_utc": "2026-12-16T03:30:08.378Z",
   "latest_period": "2026-09-30",
   "quarters": [
     {
@@ -542,7 +542,7 @@
       "NON_ETF_VERIFIED",
       "SCHEMA_INTEGRITY_VERIFIED"
     ],
-    "verified_at_utc": "2026-12-11T01:00:11.745Z",
+    "verified_at_utc": "2026-12-16T03:30:08.378Z",
     "balance_sheet_levels": {
       "2026-09-30": {
         "direct_total": "VERIFIED",
@@ -579,5 +579,5 @@
     },
     "warnings": []
   },
-  "content_hash": "36666223a476304a85666f546de9c015b4adc3fd7f0a57997cec4100af9f9f3e"
+  "content_hash": "83287b75358e1e732ee4d7a6220585fa94a0e49299d4553eec89c56b92d6e128"
 }

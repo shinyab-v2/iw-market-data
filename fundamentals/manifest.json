@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-12T04:00:10.090Z",
+  "updated_at_utc": "2026-12-16T03:30:08.403Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450",
@@ -273,13 +273,13 @@
       "updated_at_utc": "2026-11-27T04:58:17.015Z"
     },
     "CVI": {
-      "latest_hash": "36666223a476304a85666f546de9c015b4adc3fd7f0a57997cec4100af9f9f3e",
+      "latest_hash": "83287b75358e1e732ee4d7a6220585fa94a0e49299d4553eec89c56b92d6e128",
       "latest_period": "2026-09-30",
       "filing_date": "2026-11-03",
-      "path": "fundamentals/versions/CVI/36666223a476304a85666f546de9c015b4adc3fd7f0a57997cec4100af9f9f3e.json",
+      "path": "fundamentals/versions/CVI/83287b75358e1e732ee4d7a6220585fa94a0e49299d4553eec89c56b92d6e128.json",
       "canonical_path": "fundamentals/CVI.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-12-11T01:00:11.764Z"
+      "updated_at_utc": "2026-12-16T03:30:08.403Z"
     },
     "DINO": {
       "latest_hash": "05bb0848ddb395ee1472fa1089da2fc407372a9dd1a02e11e1a8778adfb58900",
