@@ -104,6 +104,19 @@ try {
     ok: true,
     json: async () => yahooBars(new URL(url).searchParams.get('range') === '5y' ? 520 : 499)
   });
+  const preClose = { ...options, now: new Date(nyDate + 'T15:55:52Z') };
+  // A previously published same-day bar cannot be rolled back.
+  assert.equal((await runBuild(preClose)).failed, 1);
+  assert.deepEqual(JSON.parse(fs.readFileSync(usPricesFile, 'utf8')), existing);
+  fs.unlinkSync(usPricesFile);
+  assert.equal((await runBuild(preClose)).failed, 0);
+  const priorPrices = JSON.parse(fs.readFileSync(usPricesFile, 'utf8'));
+  const priorIndicators = JSON.parse(fs.readFileSync(path.join(indicatorsDir, 'SOXL.json'), 'utf8'));
+  assert.equal(priorPrices.rows.length, 500);
+  assert.equal(priorPrices.rows.at(-1).d, prior);
+  assert.equal(priorIndicators.price_date, prior);
+  assert.equal(priorIndicators.rows_hash, priorPrices.rows_hash);
+  options.now = new Date(nyDate + 'T21:00:00Z');
   const us = await runBuild(options);
   assert.equal(us.failed, 0);
   const usPrices = JSON.parse(fs.readFileSync(usPricesFile, 'utf8'));
@@ -111,6 +124,12 @@ try {
   assert.equal(usPrices.rows.length, 500);
   assert.equal(usPrices.rows.at(-1).d, nyDate);
   assert.equal(usIndicators.rows_hash, usPrices.rows_hash);
+  const shortDay = yahooBars(520);
+  const end = Date.parse(nyDate + 'T18:00:00Z') / 1000;
+  shortDay.chart.result[0].meta = { currentTradingPeriod: { regular: { end } } };
+  globalThis.fetch = async () => ({ok: true, json: async () => shortDay});
+  assert.equal((await runBuild({...options, now: new Date(end * 1000 - 1)})).failed, 1);
+  assert.equal((await runBuild({...options, now: new Date(end * 1000)})).failed, 0);
   globalThis.fetch = async () => ({ok: true, json: async () => yahooBars(499)});
   const truncated = await runBuild(options);
   assert.equal(truncated.failed, 1);
