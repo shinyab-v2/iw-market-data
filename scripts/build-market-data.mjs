@@ -155,7 +155,7 @@ async function fetchDomestic(ticker, count = 500) {
   return { ok: false, error: 'NO_ROWS', rows: [] };
 }
 
-async function fetchUs(ticker, count = 500) {
+async function fetchUs(ticker, count, now) {
   const sym = normalizeTickerString(ticker);
   try {
     // A rolling two-year window can contain fewer than 500 trading sessions.
@@ -163,7 +163,17 @@ async function fetchUs(ticker, count = 500) {
     const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
     if (!res.ok) return { ok: false, error: `HTTP_${res.status}`, rows: [] };
     const data = await res.json();
-    const rows = parseYahooChart(data, count);
+    // Use the build start time so a request crossing the close stays conservative.
+    const today = formatNyDate(now.getTime() / 1000);
+    const end = data.chart?.result?.[0]?.meta?.currentTradingPeriod?.regular?.end;
+    const hour = Number(new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York', hour: '2-digit', hourCycle: 'h23'
+    }).format(now));
+    const closed = Number.isFinite(end) && formatNyDate(end) === today
+      ? now.getTime() >= end * 1000 : hour >= 16;
+    // Preserve future rows for rejection and retain a full window after filtering.
+    const rows = parseYahooChart(data, count + 1)
+      .filter(row => closed || row.d !== today).slice(-count);
     if (rows.length > 0) return { ok: true, provider: 'YAHOO_CHART', rows };
     return { ok: false, error: 'NO_VALID_OHLCV', rows: [] };
   } catch (err) {
@@ -575,7 +585,7 @@ export async function runBuild({
       result = await fetchDomestic(ticker, count + 1);
       result.rows = selectDomesticEodRows(result.rows, now, count);
     } else if (!incremental) {
-      result = await fetchUs(ticker, count);
+      result = await fetchUs(ticker, count, now);
     }
 
     if (result?.skipped) {
