@@ -1,6 +1,6 @@
 {
   "schema_version": "fundamental-manifest.v1",
-  "updated_at_utc": "2026-12-16T03:30:08.403Z",
+  "updated_at_utc": "2026-12-21T09:09:55.581Z",
   "tickers": {
     "FSLY": {
       "latest_hash": "f97657f60e3111d3d4d0640b9cf4dc5bd1ee0141e5b2eb29e13b15b3e9a72450",
@@ -228,13 +228,13 @@
       "updated_at_utc": "2026-12-11T01:00:32.975Z"
     },
     "MU": {
-      "latest_hash": "15bcb4de48c9c50f81c0b42d3eaaf7a92ea5a2157533252b5c365e4090700a3f",
-      "latest_period": "2026-09-03",
-      "filing_date": "2026-10-09",
-      "path": "fundamentals/versions/MU/15bcb4de48c9c50f81c0b42d3eaaf7a92ea5a2157533252b5c365e4090700a3f.json",
+      "latest_hash": "e4183e3f1532774fef08f939710b0c4eb5f4c873f8da8abc4bb53d13a84958e8",
+      "latest_period": "2026-12-03",
+      "filing_date": "2026-12-18",
+      "path": "fundamentals/versions/MU/e4183e3f1532774fef08f939710b0c4eb5f4c873f8da8abc4bb53d13a84958e8.json",
       "canonical_path": "fundamentals/MU.json",
       "quarters_count": 8,
-      "updated_at_utc": "2026-12-11T01:00:34.277Z"
+      "updated_at_utc": "2026-12-21T09:09:55.581Z"
     },
     "SNDK": {
       "latest_hash": "a52283a3c97816398dd3fa0ad2afe5f3279bcd3719d6e66edec2f6e5ec3d858f",
