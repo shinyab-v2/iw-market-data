@@ -1,9 +1,9 @@
 {
   "ticker": "SOXL",
-  "updatedAt": "2026-12-22T03:02:28.290Z",
+  "updatedAt": "2026-12-23T01:58:01.456Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "21e43bc7d7610551aa5dc6ae393e03627cb5e0fcec8981909935b9b8ed05372e",
+  "rows_hash": "9e5688ce272c748f61954ab44f59010bbbe3497b9b2bc8190f5c3196cc145fe8",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 45.1,
       "l": 41.17,
       "c": 44.24,
-      "v": 183904600
+      "v": 188354600
     }
   ]
 }

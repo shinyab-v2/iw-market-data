@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "TSLA",
-  "updated_at_utc": "2026-12-22T03:02:29.290Z",
+  "updated_at_utc": "2026-12-23T01:58:02.469Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-21",
@@ -25,9 +25,9 @@
   "bb_lower": 332.56,
   "bb_percent_b": 0.573,
   "bb_width_pct": 26.8,
-  "volume": 27044200,
-  "volume_ma20": 36650060,
-  "volume_ratio": 0.738,
+  "volume": 27114600,
+  "volume_ma20": 36653580,
+  "volume_ratio": 0.74,
   "volume_signal": "NORMAL",
   "atr14": 18.22,
   "adx14": 14.9,
@@ -55,8 +55,8 @@
   "bbLower": 332.56,
   "bbPercentB": 0.573,
   "bbWidthPct": 26.8,
-  "volumeMA20": 36650060,
-  "volumeRatio": 0.738,
+  "volumeMA20": 36653580,
+  "volumeRatio": 0.74,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -21.51,
   "fromLow52Pct": 31.66,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "eac2bab765411ba99c2a3beebe628ebc5dc5a786459a5b6eb242829742bbf1f4"
+  "rows_hash": "28bea1eab010d20849fe0870894c82c381e31cf144728efced8a21a74e742691"
 }

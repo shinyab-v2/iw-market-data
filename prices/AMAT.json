@@ -1,9 +1,9 @@
 {
   "ticker": "AMAT",
-  "updatedAt": "2026-12-22T03:02:30.794Z",
+  "updatedAt": "2026-12-23T01:58:03.650Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "bcc3a7481d1e905c3fde35f61ca4e28cbd97a0b62ce4e04f2b12fb90962a06a7",
+  "rows_hash": "bf93c3714273ce6e83decebd6cea501b32d3c198faf29c41d9312c770047f419",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 325.37,
       "l": 309.97,
       "c": 317.75,
-      "v": 6939000
+      "v": 6949700
     }
   ]
 }

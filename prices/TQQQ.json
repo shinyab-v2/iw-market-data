@@ -1,9 +1,9 @@
 {
   "ticker": "TQQQ",
-  "updatedAt": "2026-12-22T03:02:28.494Z",
+  "updatedAt": "2026-12-23T01:58:01.641Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "b52d80ca8ac650c23169d8126565cbd7357bc789c88688d7d667fb0193f22f72",
+  "rows_hash": "d943c69df2ba5b72441f124ce06d2f3d1b0fa5d88951b9da38eb30bbf118aba9",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 55.06,
       "l": 52.99,
       "c": 54.19,
-      "v": 78312000
+      "v": 79351900
     }
   ]
 }

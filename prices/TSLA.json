@@ -1,9 +1,9 @@
 {
   "ticker": "TSLA",
-  "updatedAt": "2026-12-22T03:02:29.289Z",
+  "updatedAt": "2026-12-23T01:58:02.468Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "eac2bab765411ba99c2a3beebe628ebc5dc5a786459a5b6eb242829742bbf1f4",
+  "rows_hash": "28bea1eab010d20849fe0870894c82c381e31cf144728efced8a21a74e742691",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 406.2,
       "l": 391.31,
       "c": 391.54,
-      "v": 27044200
+      "v": 27114600
     }
   ]
 }

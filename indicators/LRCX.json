@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "LRCX",
-  "updated_at_utc": "2026-12-22T03:02:30.466Z",
+  "updated_at_utc": "2026-12-23T01:58:03.450Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-21",
@@ -25,9 +25,9 @@
   "bb_lower": 170.45,
   "bb_percent_b": 0.4742,
   "bb_width_pct": 22.68,
-  "volume": 11696400,
-  "volume_ma20": 13515200,
-  "volume_ratio": 0.865,
+  "volume": 11709100,
+  "volume_ma20": 13515835,
+  "volume_ratio": 0.866,
   "volume_signal": "NORMAL",
   "atr14": 13.62,
   "adx14": 14.92,
@@ -55,8 +55,8 @@
   "bbLower": 170.45,
   "bbPercentB": 0.4742,
   "bbWidthPct": 22.68,
-  "volumeMA20": 13515200,
-  "volumeRatio": 0.865,
+  "volumeMA20": 13515835,
+  "volumeRatio": 0.866,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -56.41,
   "fromLow52Pct": 15.08,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "6cf885494ee11e8b859d7388d8ad1655808f2977c36bb5830ef9c9ed8c28953b"
+  "rows_hash": "4d9d410979169831d501c688f66945d9b52360299a67fdf48d0246a2213ff22f"
 }

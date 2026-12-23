@@ -1,9 +1,9 @@
 {
   "ticker": "TSM",
-  "updatedAt": "2026-12-22T03:02:31.947Z",
+  "updatedAt": "2026-12-23T01:58:04.703Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "d7cb307896d8b9568cf6460171971b5ac7b28e5544d80513a3d10656a1f4c6a3",
+  "rows_hash": "780f1c5ff5e4f6a9a0af3f98863ab55124fffda6537f4abeb4fa30eab6907539",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 363.14,
       "l": 353.84,
       "c": 358.04,
-      "v": 10450800
+      "v": 10674100
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "PLTR",
-  "updatedAt": "2026-12-22T03:02:32.112Z",
+  "updatedAt": "2026-12-23T01:58:04.833Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "a6a397e2725d58bdabedda65787847f0c63dce572aceb97c76d17a3a4c1ded8f",
+  "rows_hash": "8201b0836bd996c6abd05dcf29f2a19ec2f9a0f56515c0ad6cb8ae3d3525edd2",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 210.97,
       "l": 204.71,
       "c": 207.04,
-      "v": 21190900
+      "v": 21479900
     }
   ]
 }

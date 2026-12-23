@@ -1,9 +1,9 @@
 {
   "ticker": "MRVL",
-  "updatedAt": "2026-12-22T03:02:31.467Z",
+  "updatedAt": "2026-12-23T01:58:04.366Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "d00665384d504ef875864ca61bca71c9690ce8e44f5504eca96162142da7df6c",
+  "rows_hash": "286dd2905860c495ad7354eb2bb0a5a248814dcee755deab6ecc1c06ca7e75eb",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 175.68,
       "l": 170.31,
       "c": 174.9,
-      "v": 16113600
+      "v": 16246200
     }
   ]
 }

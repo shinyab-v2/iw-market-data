@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "SOXL",
-  "updated_at_utc": "2026-12-22T03:02:28.290Z",
+  "updated_at_utc": "2026-12-23T01:58:01.457Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-21",
@@ -25,9 +25,9 @@
   "bb_lower": 26.05,
   "bb_percent_b": 0.7761,
   "bb_width_pct": 62.07,
-  "volume": 183904600,
-  "volume_ma20": 300167715,
-  "volume_ratio": 0.613,
+  "volume": 188354600,
+  "volume_ma20": 300390215,
+  "volume_ratio": 0.627,
   "volume_signal": "LOW",
   "atr14": 7.52,
   "adx14": 24.88,
@@ -55,8 +55,8 @@
   "bbLower": 26.05,
   "bbPercentB": 0.7761,
   "bbWidthPct": 62.07,
-  "volumeMA20": 300167715,
-  "volumeRatio": 0.613,
+  "volumeMA20": 300390215,
+  "volumeRatio": 0.627,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -85.35,
   "fromLow52Pct": 79.76,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "21e43bc7d7610551aa5dc6ae393e03627cb5e0fcec8981909935b9b8ed05372e"
+  "rows_hash": "9e5688ce272c748f61954ab44f59010bbbe3497b9b2bc8190f5c3196cc145fe8"
 }

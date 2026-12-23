@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "MSFT",
-  "updated_at_utc": "2026-12-22T03:02:29.656Z",
+  "updated_at_utc": "2026-12-23T01:58:02.839Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-21",
@@ -25,9 +25,9 @@
   "bb_lower": 412.95,
   "bb_percent_b": 0.474,
   "bb_width_pct": 20.95,
-  "volume": 28457500,
-  "volume_ma20": 29214245,
-  "volume_ratio": 0.974,
+  "volume": 28511900,
+  "volume_ma20": 29216965,
+  "volume_ratio": 0.976,
   "volume_signal": "NORMAL",
   "atr14": 15.33,
   "adx14": 41.75,
@@ -55,8 +55,8 @@
   "bbLower": 412.95,
   "bbPercentB": 0.474,
   "bbWidthPct": 20.95,
-  "volumeMA20": 29214245,
-  "volumeRatio": 0.974,
+  "volumeMA20": 29216965,
+  "volumeRatio": 0.976,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -17.95,
   "fromLow52Pct": 31.37,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "6aee624b22d5359df9a7806b9c7e9e520a19c796c6bd2432fcb9ca9506c71df2"
+  "rows_hash": "e4da2abe420cf7338a453f6112c0886cea089c06388c2c38a5332903a4369635"
 }

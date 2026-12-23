@@ -1,9 +1,9 @@
 {
   "ticker": "SPY",
-  "updatedAt": "2026-12-22T03:02:28.907Z",
+  "updatedAt": "2026-12-23T01:58:02.011Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "60c7d5f1ed70a15a15990688f60d5b239ff24f9eadcd0ca8422cda2bb2fac3dc",
+  "rows_hash": "97640da14595bb4baba8dedd60f0cc24cd9a52a67796411b4779855033329056",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 733.45,
       "l": 728.35,
       "c": 731.48,
-      "v": 49893600
+      "v": 49968900
     }
   ]
 }

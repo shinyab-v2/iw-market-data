@@ -1,9 +1,9 @@
 {
   "ticker": "BE",
-  "updatedAt": "2026-12-22T03:02:30.087Z",
+  "updatedAt": "2026-12-23T01:58:03.131Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "888b56285c8cac30e94c520003e61ac3cc19c3e9d4e14322a4cf2569eaa15a22",
+  "rows_hash": "1e88597bcafb152b6f4738b5f9351a9fd6483b0005923de77a9fd4e53ecce65b",
   "rows": [
     {
       "d": "2024-12-23",
@@ -4003,7 +4003,7 @@
       "h": 218.197,
       "l": 206.46,
       "c": 210.72,
-      "v": 8700400
+      "v": 8729900
     }
   ]
 }
