@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "TQQQ",
-  "updated_at_utc": "2026-12-29T04:08:02.951Z",
+  "updated_at_utc": "2026-12-30T02:27:56.327Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 42.24,
   "bb_percent_b": 0.7594,
   "bb_width_pct": 31,
-  "volume": 54111700,
-  "volume_ma20": 87596895,
-  "volume_ratio": 0.618,
+  "volume": 54840500,
+  "volume_ma20": 87633335,
+  "volume_ratio": 0.626,
   "volume_signal": "LOW",
   "atr14": 3.51,
   "adx14": 18.95,
@@ -55,8 +55,8 @@
   "bbLower": 42.24,
   "bbPercentB": 0.7594,
   "bbWidthPct": 31,
-  "volumeMA20": 87596895,
-  "volumeRatio": 0.618,
+  "volumeMA20": 87633335,
+  "volumeRatio": 0.626,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -38.69,
   "fromLow52Pct": 44.72,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "827e81323858fe7cc090ccee499dadf16945224f331e61c564128fef9612ffde"
+  "rows_hash": "2d4110f9fcdbfcf3a439bc7fce1bf56b7a99dbcd4e06dceaac890677e3a833c2"
 }

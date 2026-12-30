@@ -1,9 +1,9 @@
 {
   "ticker": "AMD",
-  "updatedAt": "2026-12-29T04:08:04.803Z",
+  "updatedAt": "2026-12-30T02:27:57.798Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "2502f445c35277d2163f29abc3b8f496250caf2a1bb5951151371b974a113076",
+  "rows_hash": "060433e348fc2f03cc7ddabfd9c6b0f97cbb3c615e791aeba88d2dcf480aa115",
   "rows": [
     {
       "d": "2024-12-30",
@@ -4003,7 +4003,7 @@
       "h": 486.53,
       "l": 467.79,
       "c": 484.13,
-      "v": 14700800
+      "v": 14774800
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "AAPL",
-  "updated_at_utc": "2026-12-29T04:08:04.007Z",
+  "updated_at_utc": "2026-12-30T02:27:57.134Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 325.53,
   "bb_percent_b": 0.5316,
   "bb_width_pct": 10.01,
-  "volume": 22979000,
-  "volume_ma20": 43183000,
-  "volume_ratio": 0.532,
+  "volume": 22996200,
+  "volume_ma20": 43183860,
+  "volume_ratio": 0.533,
   "volume_signal": "LOW",
   "atr14": 6.53,
   "adx14": 30.54,
@@ -55,8 +55,8 @@
   "bbLower": 325.53,
   "bbPercentB": 0.5316,
   "bbWidthPct": 10.01,
-  "volumeMA20": 43183000,
-  "volumeRatio": 0.532,
+  "volumeMA20": 43183860,
+  "volumeRatio": 0.533,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -4.73,
   "fromLow52Pct": 41.22,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "a1985e214741a2e57dbe1b5f7807d233bd6d6e9ec3cf7f7d15f736099d1f3526"
+  "rows_hash": "4d807d40804cb1cf5436ff09e718151f2f1ab6f64654d4345919c0ffe720afa5"
 }

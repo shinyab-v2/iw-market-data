@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "AVGO",
-  "updated_at_utc": "2026-12-29T04:08:05.587Z",
+  "updated_at_utc": "2026-12-30T02:27:58.452Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 288.53,
   "bb_percent_b": 0.8633,
   "bb_width_pct": 37.67,
-  "volume": 15866900,
-  "volume_ma20": 33721835,
-  "volume_ratio": 0.471,
+  "volume": 15926100,
+  "volume_ma20": 33724795,
+  "volume_ratio": 0.472,
   "volume_signal": "LOW",
   "atr14": 17.1,
   "adx14": 38.73,
@@ -55,8 +55,8 @@
   "bbLower": 288.53,
   "bbPercentB": 0.8633,
   "bbWidthPct": 37.67,
-  "volumeMA20": 33721835,
-  "volumeRatio": 0.471,
+  "volumeMA20": 33724795,
+  "volumeRatio": 0.472,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -18.36,
   "fromLow52Pct": 45.37,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "1ff6b1e76d589c7f55e09d292ae556c5f43f10c88432b4e1ffcae6316b40357c"
+  "rows_hash": "c10fba7c236c68ad4eb820828799ca36874816713707998d2e7e30299af9f815"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "NVDA",
-  "updated_at_utc": "2026-12-29T04:08:03.631Z",
+  "updated_at_utc": "2026-12-30T02:27:56.789Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 115.89,
   "bb_percent_b": 0.6106,
   "bb_width_pct": 31,
-  "volume": 140549200,
-  "volume_ma20": 260948325,
-  "volume_ratio": 0.539,
+  "volume": 141822800,
+  "volume_ma20": 261012005,
+  "volume_ratio": 0.543,
   "volume_signal": "LOW",
   "atr14": 8.31,
   "adx14": 27.97,
@@ -55,8 +55,8 @@
   "bbLower": 115.89,
   "bbPercentB": 0.6106,
   "bbWidthPct": 31,
-  "volumeMA20": 260948325,
-  "volumeRatio": 0.539,
+  "volumeMA20": 261012005,
+  "volumeRatio": 0.543,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -41.71,
   "fromLow52Pct": 19.96,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "a2301aa514d2ac2fc806288552200ceabc095644bbfb9c3bebd68ac5946a7af9"
+  "rows_hash": "fa0bec8b69baa5837438aa47e38eee45dbace4b8717ce2869e64148158f5858d"
 }

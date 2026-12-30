@@ -1,9 +1,9 @@
 {
   "ticker": "MSFT",
-  "updatedAt": "2026-12-29T04:08:04.272Z",
+  "updatedAt": "2026-12-30T02:27:57.283Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "77ad83b47d7bd9fbeea9701a4dccf814cf2f28c3520a975652d55a5b2a4152b7",
+  "rows_hash": "dfe3bcfdcf8169262b72d273ecf15d77633bdb1ed583f08208876855e3a24d8a",
   "rows": [
     {
       "d": "2024-12-30",
@@ -4003,7 +4003,7 @@
       "h": 467.08,
       "l": 461.62,
       "c": 463.73,
-      "v": 11026500
+      "v": 11063300
     }
   ]
 }

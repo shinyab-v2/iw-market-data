@@ -1,9 +1,9 @@
 {
   "ticker": "LRCX",
-  "updatedAt": "2026-12-29T04:08:04.975Z",
+  "updatedAt": "2026-12-30T02:27:57.942Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "da0157f0eb8dc2b918c98aea096e32ba0f2cfaf3fb53105e321554b7e4a817fe",
+  "rows_hash": "250e80a38b3317ff1d9993eed6b7dde1486970be07716d89634fb08c219f9edb",
   "rows": [
     {
       "d": "2024-12-30",
@@ -4003,7 +4003,7 @@
       "h": 186.75,
       "l": 176.84,
       "c": 185.93,
-      "v": 9436500
+      "v": 9452500
     }
   ]
 }

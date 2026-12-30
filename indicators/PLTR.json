@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "PLTR",
-  "updated_at_utc": "2026-12-29T04:08:06.486Z",
+  "updated_at_utc": "2026-12-30T02:27:59.107Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 162.63,
   "bb_percent_b": 0.8459,
   "bb_width_pct": 27.68,
-  "volume": 13009000,
-  "volume_ma20": 18976710,
-  "volume_ratio": 0.686,
+  "volume": 13038200,
+  "volume_ma20": 18978170,
+  "volume_ratio": 0.687,
   "volume_signal": "LOW",
   "atr14": 7.74,
   "adx14": 40.36,
@@ -55,8 +55,8 @@
   "bbLower": 162.63,
   "bbPercentB": 0.8459,
   "bbWidthPct": 27.68,
-  "volumeMA20": 18976710,
-  "volumeRatio": 0.686,
+  "volumeMA20": 18978170,
+  "volumeRatio": 0.687,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -2.87,
   "fromLow52Pct": 94.43,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "3329122c2d6cac60932dfd9886b331bec1e1c5c409d5ff9e9aef968d37b0ef57"
+  "rows_hash": "e6c83955d5afa096b57a731ece1cb3d9c7611c55f7d9637875bc75fc5fd9e59e"
 }

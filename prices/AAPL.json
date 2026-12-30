@@ -1,9 +1,9 @@
 {
   "ticker": "AAPL",
-  "updatedAt": "2026-12-29T04:08:04.006Z",
+  "updatedAt": "2026-12-30T02:27:57.133Z",
   "currency": "USD",
   "market": "US",
-  "rows_hash": "a1985e214741a2e57dbe1b5f7807d233bd6d6e9ec3cf7f7d15f736099d1f3526",
+  "rows_hash": "4d807d40804cb1cf5436ff09e718151f2f1ab6f64654d4345919c0ffe720afa5",
   "rows": [
     {
       "d": "2024-12-30",
@@ -4003,7 +4003,7 @@
       "h": 347.99,
       "l": 342.7,
       "c": 343.76,
-      "v": 22979000
+      "v": 22996200
     }
   ]
 }

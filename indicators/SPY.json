@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "SPY",
-  "updated_at_utc": "2026-12-29T04:08:03.404Z",
+  "updated_at_utc": "2026-12-30T02:27:56.632Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 690.63,
   "bb_percent_b": 0.7415,
   "bb_width_pct": 8.95,
-  "volume": 38147500,
-  "volume_ma20": 52118385,
-  "volume_ratio": 0.732,
+  "volume": 38207500,
+  "volume_ma20": 52121385,
+  "volume_ratio": 0.733,
   "volume_signal": "NORMAL",
   "atr14": 11.42,
   "adx14": 26.75,
@@ -55,8 +55,8 @@
   "bbLower": 690.63,
   "bbPercentB": 0.7415,
   "bbWidthPct": 8.95,
-  "volumeMA20": 52118385,
-  "volumeRatio": 0.732,
+  "volumeMA20": 52121385,
+  "volumeRatio": 0.733,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -5.51,
   "fromLow52Pct": 17.37,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "c6c884d84e61e7fca91656d0248530279e9fba9d18593328a46adb74fb86d93d"
+  "rows_hash": "ce388e4308135f312775e5f196a52882d7972872f51c2a9746426af84890a44a"
 }

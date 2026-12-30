@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "ARM",
-  "updated_at_utc": "2026-12-29T04:08:06.150Z",
+  "updated_at_utc": "2026-12-30T02:27:58.846Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 141.09,
   "bb_percent_b": 0.7281,
   "bb_width_pct": 36.61,
-  "volume": 2407800,
-  "volume_ma20": 5503505,
-  "volume_ratio": 0.438,
+  "volume": 2420600,
+  "volume_ma20": 5504145,
+  "volume_ratio": 0.44,
   "volume_signal": "LOW",
   "atr14": 12.16,
   "adx14": 25.92,
@@ -55,8 +55,8 @@
   "bbLower": 141.09,
   "bbPercentB": 0.7281,
   "bbWidthPct": 36.61,
-  "volumeMA20": 5503505,
-  "volumeRatio": 0.438,
+  "volumeMA20": 5504145,
+  "volumeRatio": 0.44,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -58.67,
   "fromLow52Pct": 87.08,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "367a3c444b3145e71e336252128d958f201d746e4223e2f8aedffdb6b328d4e8"
+  "rows_hash": "4d514b377b604d636f2e97d6aec881accbe3d158744c46056be60e830d912e47"
 }

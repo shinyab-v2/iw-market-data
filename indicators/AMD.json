@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "AMD",
-  "updated_at_utc": "2026-12-29T04:08:04.804Z",
+  "updated_at_utc": "2026-12-30T02:27:57.798Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 387.13,
   "bb_percent_b": 0.696,
   "bb_width_pct": 30.51,
-  "volume": 14700800,
-  "volume_ma20": 24468320,
-  "volume_ratio": 0.601,
+  "volume": 14774800,
+  "volume_ma20": 24472020,
+  "volume_ratio": 0.604,
   "volume_signal": "LOW",
   "atr14": 32.45,
   "adx14": 25.63,
@@ -55,8 +55,8 @@
   "bbLower": 387.13,
   "bbPercentB": 0.696,
   "bbWidthPct": 30.51,
-  "volumeMA20": 24468320,
-  "volumeRatio": 0.601,
+  "volumeMA20": 24472020,
+  "volumeRatio": 0.604,
   "volumeSignal": "LOW",
   "fromHigh52Pct": -26.48,
   "fromLow52Pct": 157.21,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "2502f445c35277d2163f29abc3b8f496250caf2a1bb5951151371b974a113076"
+  "rows_hash": "060433e348fc2f03cc7ddabfd9c6b0f97cbb3c615e791aeba88d2dcf480aa115"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ticker": "AMAT",
-  "updated_at_utc": "2026-12-29T04:08:05.201Z",
+  "updated_at_utc": "2026-12-30T02:27:58.115Z",
   "source": "IW_MARKET_DATA_CDN",
   "source_status": "available",
   "price_date": "2026-12-28",
@@ -25,9 +25,9 @@
   "bb_lower": 282.68,
   "bb_percent_b": 0.3278,
   "bb_width_pct": 20.63,
-  "volume": 6236000,
-  "volume_ma20": 7281725,
-  "volume_ratio": 0.856,
+  "volume": 6252300,
+  "volume_ma20": 7282540,
+  "volume_ratio": 0.859,
   "volume_signal": "NORMAL",
   "atr14": 19.41,
   "adx14": 16.91,
@@ -55,8 +55,8 @@
   "bbLower": 282.68,
   "bbPercentB": 0.3278,
   "bbWidthPct": 20.63,
-  "volumeMA20": 7281725,
-  "volumeRatio": 0.856,
+  "volumeMA20": 7282540,
+  "volumeRatio": 0.859,
   "volumeSignal": "NORMAL",
   "fromHigh52Pct": -58.9,
   "fromLow52Pct": 18.76,
@@ -78,5 +78,5 @@
     "bbAvailable": true,
     "rsiAvailable": true
   },
-  "rows_hash": "2baf21d32002b5235a45717d383e677a60e396076382ada8e8229aef23a22570"
+  "rows_hash": "ce5b25ef04db584b79a95205854ace05c39e0460b36f4f279981f43d1f914421"
 }
